@@ -1,0 +1,44 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "text": {
+          "type": "cds.String",
+          "default": {
+            "val": "it's"
+          }
+        },
+        "active": {
+          "type": "cds.Boolean",
+          "default": {
+            "val": true
+          }
+        },
+        "amount": {
+          "type": "cds.Double",
+          "default": {
+            "val": "1.2e3",
+            "literal": "number"
+          }
+        },
+        "empty": {
+          "type": "cds.String",
+          "default": {
+            "val": null
+          }
+        }
+      },
+      "doc": "Compare rendering of escaped strings, boolean, numeric exponent and null defaults."
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

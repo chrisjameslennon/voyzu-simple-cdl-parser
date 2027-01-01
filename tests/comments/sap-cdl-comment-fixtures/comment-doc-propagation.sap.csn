@@ -1,0 +1,46 @@
+{
+  "definitions": {
+    "CommentName": {
+      "kind": "type",
+      "doc": "Name type documentation.",
+      "type": "cds.String"
+    },
+    "CommentAspect": {
+      "kind": "aspect",
+      "doc": "Aspect documentation.",
+      "elements": {
+        "name": {
+          "doc": "Name documentation.",
+          "type": "CommentName"
+        }
+      }
+    },
+    "CommentSource": {
+      "kind": "entity",
+      "includes": [
+        "CommentAspect"
+      ],
+      "elements": {
+        "name": {
+          "type": "CommentName"
+        }
+      }
+    },
+    "CommentInherited": {
+      "kind": "entity",
+      "includes": [
+        "CommentSource"
+      ],
+      "elements": {
+        "name": {
+          "type": "CommentName"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

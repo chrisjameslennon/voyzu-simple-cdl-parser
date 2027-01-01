@@ -1,0 +1,287 @@
+{
+  "summary": {
+    "identical": 56
+  },
+  "results": [
+    {
+      "file": "01-identifiers/.generated/identifier-length-63/identifier-length-63.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "01-identifiers/.generated/identifier-length-64/identifier-length-64.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "01-identifiers/.generated/identifier-length-utf8/identifier-length-utf8.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "01-identifiers/.generated/namespace-flattening/namespace-flattening.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "01-identifiers/.generated/reserved-words/reserved-words.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "01-identifiers/.generated/special-characters/special-characters.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "01-identifiers/.generated/structured-flattening/structured-flattening.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/array-scalar/array-scalar.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/array-structured/array-structured.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/boolean/boolean.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/date/date.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/double/double.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/integer/integer.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/large-string/large-string.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/map/map.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/string-default-length/string-default-length.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/string-length/string-length.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/time/time.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/timestamp/timestamp.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "02-data-types/.generated/uuid/uuid.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/association-cascade/association-cascade.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/cascade-inheritance/cascade-inheritance.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/composite-foreign-key/composite-foreign-key.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/composition-cascade/composition-cascade.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/constraint-deferral/constraint-deferral.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/constraint-naming/constraint-naming.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/constraint-placement/constraint-placement.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/integrity-db/integrity-db.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/integrity-default/integrity-default.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/integrity-false/integrity-false.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/integrity-inheritance/integrity-inheritance.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/integrity-rt/integrity-rt.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/integrity-true/integrity-true.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "03-relationships/.generated/structured-foreign-key/structured-foreign-key.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/bivalent-equality/bivalent-equality.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/bivalent-inequality/bivalent-inequality.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/enum-default/enum-default.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/expression-rendering/expression-rendering.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/key-nullability/key-nullability.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/nonstored-calculation/nonstored-calculation.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/primary-key/primary-key.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/stored-calculation/stored-calculation.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/timestamp-current/timestamp-current.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/timestamp-now/timestamp-now.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/unique-constraint/unique-constraint.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/.generated/virtual-element/virtual-element.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "05-projections/.generated/calculated-association-path/calculated-association-path.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "05-projections/.generated/join-aliases/join-aliases.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "05-projections/.generated/projection-column-order/projection-column-order.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "05-projections/.generated/view-alias/view-alias.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "05-projections/.generated/view-dependencies/view-dependencies.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "06-general/.generated/column-order/column-order.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "06-general/.generated/documentation-comments/documentation-comments.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "06-general/.generated/literal-formatting/literal-formatting.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "06-general/.generated/sql-formatting/sql-formatting.csn.json",
+      "mode": "database",
+      "status": "identical"
+    },
+    {
+      "file": "06-general/.generated/statement-order/statement-order.csn.json",
+      "mode": "database",
+      "status": "identical"
+    }
+  ]
+}

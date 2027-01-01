@@ -1,0 +1,14 @@
+CREATE TABLE LiteralExpressions (
+  base INTEGER,
+  literalTrue BOOLEAN GENERATED ALWAYS AS (TRUE) STORED,
+  literalFalse BOOLEAN GENERATED ALWAYS AS (FALSE) STORED,
+  literalNull VARCHAR(255) GENERATED ALWAYS AS (NULL) STORED,
+  literalInteger INTEGER GENERATED ALWAYS AS (11) STORED,
+  literalDecimal DECIMAL GENERATED ALWAYS AS (2.4) STORED,
+  literalExponentInteger FLOAT8 GENERATED ALWAYS AS (1E3) STORED,
+  literalExponentSmall FLOAT8 GENERATED ALWAYS AS (1.23E-11) STORED,
+  literalString VARCHAR(255) GENERATED ALWAYS AS ('A string') STORED,
+  literalEscapedString VARCHAR(255) GENERATED ALWAYS AS ('A string''s literal') STORED,
+  literalBacktickString VARCHAR(255) GENERATED ALWAYS AS ('A string
+ paragraph') STORED
+);

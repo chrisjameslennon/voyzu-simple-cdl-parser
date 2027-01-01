@@ -1,0 +1,45 @@
+{
+  "definitions": {
+    "Suppliers": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "PurchaseOrders": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "orderDate": {
+          "type": "cds.Date"
+        },
+        "supplier": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "Suppliers",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

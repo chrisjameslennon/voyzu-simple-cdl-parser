@@ -1,0 +1,30 @@
+CREATE TABLE Customers (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE PriceLists (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE CustomerPriceLists (
+  customer_ID INTEGER NOT NULL,
+  priceList_ID INTEGER NOT NULL,
+  priority INTEGER,
+  PRIMARY KEY(customer_ID, priceList_ID)
+);
+
+ALTER TABLE CustomerPriceLists
+ADD CONSTRAINT c__CustomerPriceLists_customer
+FOREIGN KEY(customer_ID)
+REFERENCES Customers(ID)
+DEFERRABLE INITIALLY DEFERRED;
+
+ALTER TABLE CustomerPriceLists
+ADD CONSTRAINT c__CustomerPriceLists_priceList
+FOREIGN KEY(priceList_ID)
+REFERENCES PriceLists(ID)
+DEFERRABLE INITIALLY DEFERRED;

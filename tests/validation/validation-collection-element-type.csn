@@ -1,0 +1,34 @@
+{
+  "definitions": {
+    "EmailAddress": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 255,
+      "@assert.format": "^\\S+@\\S+\\.\\S+$"
+    },
+    "EmailAddresses": {
+      "kind": "type",
+      "items": {
+        "length": 255,
+        "type": "EmailAddress"
+      }
+    },
+    "Contact": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "emails": {
+          "type": "EmailAddresses"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

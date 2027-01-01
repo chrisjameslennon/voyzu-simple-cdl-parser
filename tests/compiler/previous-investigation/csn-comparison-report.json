@@ -1,0 +1,688 @@
+{
+  "sapVersion": "7.2.1",
+  "ignoredProperties": [
+    "meta.creator"
+  ],
+  "docComments": true,
+  "results": [
+    {
+      "file": "01-identifiers/identifier-length-63.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "01-identifiers/identifier-length-64.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "01-identifiers/identifier-length-utf8.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "01-identifiers/namespace-flattening.cds",
+      "sap": {
+        "status": "ok",
+        "messages": [
+          "01-identifiers/namespace-flattening.cds:1.1-3.4: Info: Ignoring doc comment as it is not written at a defined position"
+        ]
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "01-identifiers/reserved-words.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "01-identifiers/special-characters.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "01-identifiers/structured-flattening.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/array-scalar.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/array-structured.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/boolean.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/date.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/double.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/integer.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/large-string.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/map.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/string-default-length.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/string-length.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/time.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/timestamp.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "02-data-types/uuid.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/association-cascade.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/cascade-inheritance.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/composite-foreign-key.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/composition-cascade.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/constraint-deferral.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/constraint-naming.cds",
+      "sap": {
+        "status": "ok",
+        "messages": [
+          "03-relationships/constraint-naming.cds:1.1-3.4: Info: Ignoring doc comment as it is not written at a defined position"
+        ]
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/constraint-placement.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/integrity-db.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/integrity-default.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/integrity-false.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/integrity-inheritance.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/integrity-rt.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/integrity-true.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "03-relationships/structured-foreign-key.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/bivalent-equality.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/bivalent-inequality.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/enum-default.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/expression-rendering.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/key-nullability.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/nonstored-calculation.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/primary-key.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/stored-calculation.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/timestamp-current.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/timestamp-now.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/unique-constraint.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "04-constraints-and-values/virtual-element.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "05-projections/calculated-association-path.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "05-projections/join-aliases.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "05-projections/projection-column-order.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "05-projections/view-alias.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "05-projections/view-dependencies.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "06-general/column-order.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "06-general/documentation-comments.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "06-general/literal-formatting.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "06-general/sql-formatting.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    },
+    {
+      "file": "06-general/statement-order.cds",
+      "sap": {
+        "status": "ok",
+        "messages": []
+      },
+      "voyzu": {
+        "status": "ok"
+      },
+      "differences": [],
+      "comparison": "identical"
+    }
+  ],
+  "summary": {
+    "identical": 56
+  }
+}

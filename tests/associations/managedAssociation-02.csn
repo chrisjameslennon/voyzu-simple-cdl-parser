@@ -1,0 +1,45 @@
+{
+  "definitions": {
+    "Suppliers": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "PurchaseOrders": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "orderDate": {
+          "type": "cds.Date"
+        },
+        "supplier": {
+          "type": "cds.Association",
+          "target": "Suppliers",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

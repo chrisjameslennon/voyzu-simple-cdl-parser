@@ -1,0 +1,40 @@
+{
+  "definitions": {
+    "T": {
+      "kind": "entity",
+      "doc": "Compare CSN annotation normalization and FK generation under default and explicitly enabled database integrity. Case: @assert.integrity: true.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "t": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

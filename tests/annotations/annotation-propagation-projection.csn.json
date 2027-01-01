@@ -1,0 +1,69 @@
+{
+  "definitions": {
+    "Customer": {
+      "kind": "entity",
+      "@test.label": "Customer",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "@test.label": "Customer name",
+          "type": "cds.String"
+        },
+        "code": {
+          "type": "cds.String",
+          "length": 45
+        }
+      }
+    },
+    "CustomerSummary": {
+      "kind": "entity",
+      "@test.label": "Customer",
+      "projection": {
+        "from": {
+          "ref": [
+            "Customer"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "name"
+            ]
+          },
+          {
+            "ref": [
+              "code"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "@test.label": "Customer name",
+          "type": "cds.String"
+        },
+        "code": {
+          "type": "cds.String",
+          "length": 45
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

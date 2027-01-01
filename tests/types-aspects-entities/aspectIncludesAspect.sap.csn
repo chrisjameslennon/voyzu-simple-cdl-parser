@@ -1,0 +1,42 @@
+{
+  "definitions": {
+    "Identified": {
+      "kind": "aspect",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Primary": {
+      "kind": "aspect",
+      "includes": [
+        "Identified",
+        "Named"
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

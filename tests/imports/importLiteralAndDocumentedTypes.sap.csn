@@ -1,0 +1,45 @@
+{
+  "definitions": {
+    "ImportedTextValues": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "text": {
+          "type": "literalString",
+          "default": {
+            "val": "A string's literal"
+          }
+        },
+        "documentedText": {
+          "type": "commentDoc",
+          "default": {
+            "val": "hello"
+          }
+        }
+      }
+    },
+    "literalString": {
+      "kind": "type",
+      "type": "cds.String",
+      "default": {
+        "val": "A string's literal"
+      }
+    },
+    "commentDoc": {
+      "kind": "type",
+      "doc": "This is a doc comment. It must appear in CSN as the doc property.",
+      "type": "cds.String",
+      "default": {
+        "val": "hello"
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

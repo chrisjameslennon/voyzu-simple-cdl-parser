@@ -1,0 +1,118 @@
+{
+  "definitions": {
+    "voyzu.identity.Identified": {
+      "kind": "aspect",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    },
+    "voyzu.identity.Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "voyzu.identity.Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "length": 45,
+          "type": "voyzu.identity.Code"
+        }
+      }
+    },
+    "Percentage": {
+      "kind": "type",
+      "type": "cds.Decimal",
+      "precision": 5,
+      "scale": 2,
+      "@assert.range": [
+        0,
+        100
+      ]
+    },
+    "UserDiscounts": {
+      "kind": "entity",
+      "includes": [
+        "voyzu.identity.Identified",
+        "voyzu.identity.Coded"
+      ],
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "type": "voyzu.identity.Code"
+        },
+        "discount": {
+          "precision": 5,
+          "scale": 2,
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "Percentage"
+        },
+        "user": {
+          "type": "cds.Association",
+          "target": "voyzu.identity.User",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "voyzu.identity.User": {
+      "kind": "entity",
+      "includes": [
+        "voyzu.identity.Identified",
+        "voyzu.identity.Coded"
+      ],
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "type": "voyzu.identity.Code"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Product": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "discountPercentage": {
+          "precision": 5,
+          "scale": 2,
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "Percentage"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,48 @@
+{
+  "definitions": {
+    "OptionLists": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "OptionValues": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "cds.String"
+        },
+        "label": {
+          "type": "cds.String"
+        },
+        "optionList": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "OptionLists",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

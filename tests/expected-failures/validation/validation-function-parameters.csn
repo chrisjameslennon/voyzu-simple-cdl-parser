@@ -1,0 +1,25 @@
+{
+  "definitions": {
+    "ContactService": {
+      "kind": "service"
+    },
+    "ContactService.hasContact": {
+      "kind": "function",
+      "params": {
+        "email": {
+          "type": "cds.String",
+          "@mandatory": true,
+          "@assert.format": "^\\S+@\\S+\\.\\S+$"
+        }
+      },
+      "returns": {
+        "type": "cds.Boolean"
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

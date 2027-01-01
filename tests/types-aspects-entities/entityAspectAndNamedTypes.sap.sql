@@ -1,0 +1,6 @@
+CREATE TABLE Customer (
+  code VARCHAR(45),
+  id INTEGER NOT NULL,
+  name VARCHAR(120),
+  PRIMARY KEY(id)
+);

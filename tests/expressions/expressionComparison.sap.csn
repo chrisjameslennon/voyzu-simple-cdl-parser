@@ -1,0 +1,184 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "targetPrice": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "lessThan": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "<",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "greaterThan": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              ">",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "lessThanOrEqual": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "<=",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "greaterThanOrEqual": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              ">=",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "sqlEqual": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "=",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "bivalentEqual": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "==",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "sqlNotEqual": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "<>",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        },
+        "bivalentNotEqual": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "!=",
+              {
+                "ref": [
+                  "targetPrice"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

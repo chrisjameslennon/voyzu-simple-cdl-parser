@@ -1,0 +1,26 @@
+{
+  "definitions": {
+    "Person": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "age": {
+          "@assert.range": [
+            0,
+            130
+          ],
+          "@assert.range.message": "Age must be between 0 and 130",
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

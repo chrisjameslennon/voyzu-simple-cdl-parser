@@ -1,0 +1,31 @@
+{
+  "definitions": {
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "NamedShape": {
+      "kind": "type",
+      "includes": [
+        "Named"
+      ],
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        },
+        "code": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

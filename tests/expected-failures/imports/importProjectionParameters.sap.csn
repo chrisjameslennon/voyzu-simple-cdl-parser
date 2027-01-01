@@ -1,0 +1,251 @@
+{
+  "definitions": {
+    "ImportedProjectionService": {
+      "kind": "service"
+    },
+    "ImportedProjectionService.Summaries": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "ProjectionNamedElements"
+          ],
+          "as": "Summary"
+        }
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "ImportedProjectionService.submitSummary": {
+      "kind": "action",
+      "params": {
+        "summary": {
+          "type": "ImportedProjectionService.Summaries"
+        }
+      }
+    },
+    "ImportedProjectionService.createProduct": {
+      "kind": "action",
+      "params": {
+        "product": {
+          "type": "ProductWithoutID"
+        }
+      }
+    },
+    "ImportedProjectionService.validateProduct": {
+      "kind": "function",
+      "params": {
+        "product": {
+          "type": "ProductSummary"
+        }
+      },
+      "returns": {
+        "type": "cds.Boolean"
+      }
+    },
+    "Source": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "internalField": {
+          "type": "cds.String"
+        },
+        "creationDate": {
+          "type": "cds.Timestamp"
+        }
+      }
+    },
+    "ProjectionNamedElements": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "Source"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "name"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Product": {
+      "kind": "type",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "cds.String",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "ProductAll": {
+      "kind": "type",
+      "projection": {
+        "from": {
+          "ref": [
+            "Product"
+          ]
+        }
+      },
+      "elements": {
+        "ID": {
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "cds.String",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "ProductSummary": {
+      "kind": "type",
+      "projection": {
+        "from": {
+          "ref": [
+            "Product"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "ID"
+            ]
+          },
+          {
+            "ref": [
+              "code"
+            ]
+          },
+          {
+            "ref": [
+              "name"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "ID": {
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "cds.String",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "ProductWithoutID": {
+      "kind": "type",
+      "projection": {
+        "from": {
+          "ref": [
+            "Product"
+          ]
+        },
+        "columns": [
+          "*"
+        ],
+        "excluding": [
+          "ID"
+        ]
+      },
+      "elements": {
+        "code": {
+          "type": "cds.String",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "ProductService": {
+      "kind": "service"
+    },
+    "ProductService.createProduct": {
+      "kind": "action",
+      "params": {
+        "product": {
+          "type": "ProductWithoutID"
+        }
+      }
+    },
+    "ProductService.updateProduct": {
+      "kind": "action",
+      "params": {
+        "product": {
+          "type": "ProductSummary"
+        }
+      }
+    },
+    "ProductService.validateProduct": {
+      "kind": "function",
+      "params": {
+        "product": {
+          "type": "ProductAll"
+        }
+      },
+      "returns": {
+        "type": "cds.Boolean"
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

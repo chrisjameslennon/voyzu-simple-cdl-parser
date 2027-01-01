@@ -1,0 +1,41 @@
+{
+  "definitions": {
+    "CommercialService": {
+      "kind": "service"
+    },
+    "CommercialService.PriceChanged": {
+      "kind": "event",
+      "elements": {
+        "productID": {
+          "type": "cds.Integer"
+        },
+        "oldPrice": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "newPrice": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "CommercialService.OrderCancelled": {
+      "kind": "event",
+      "elements": {
+        "orderID": {
+          "type": "cds.Integer"
+        },
+        "reason": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

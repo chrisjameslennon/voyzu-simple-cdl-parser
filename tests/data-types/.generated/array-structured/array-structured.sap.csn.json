@@ -1,0 +1,28 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare Structured array storage type.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "value": {
+          "items": {
+            "elements": {
+              "value": {
+                "type": "cds.Integer"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

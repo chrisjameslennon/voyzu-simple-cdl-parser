@@ -1,0 +1,38 @@
+{
+  "definitions": {
+    "Tags": {
+      "kind": "type",
+      "items": {
+        "type": "cds.String"
+      }
+    },
+    "Taggable": {
+      "kind": "aspect",
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "Product": {
+      "kind": "entity",
+      "includes": [
+        "Taggable"
+      ],
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        },
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

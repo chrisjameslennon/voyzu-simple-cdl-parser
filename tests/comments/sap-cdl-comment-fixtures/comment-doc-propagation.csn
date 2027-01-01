@@ -1,0 +1,46 @@
+{
+  "definitions": {
+    "CommentName": {
+      "kind": "type",
+      "type": "cds.String",
+      "doc": "Name type documentation."
+    },
+    "CommentAspect": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "CommentName",
+          "doc": "Name documentation."
+        }
+      },
+      "doc": "Aspect documentation."
+    },
+    "CommentSource": {
+      "kind": "entity",
+      "includes": [
+        "CommentAspect"
+      ],
+      "elements": {
+        "name": {
+          "type": "CommentName"
+        }
+      }
+    },
+    "CommentInherited": {
+      "kind": "entity",
+      "includes": [
+        "CommentSource"
+      ],
+      "elements": {
+        "name": {
+          "type": "CommentName"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

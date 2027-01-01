@@ -1,0 +1,19 @@
+{
+  "definitions": {
+    "Foo": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      },
+      "@test.flag": true
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

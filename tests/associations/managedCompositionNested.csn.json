@@ -1,0 +1,192 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "OrderLine": {
+      "kind": "aspect",
+      "elements": {
+        "lineNo": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "product": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "Products",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "Shipment": {
+      "kind": "aspect",
+      "elements": {
+        "shipmentNo": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "lines": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "OrderLine"
+        }
+      }
+    },
+    "SalesOrders": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "shipments": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "Shipment",
+          "target": "SalesOrders.shipments",
+          "on": [
+            {
+              "ref": [
+                "shipments",
+                "up_"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SalesOrders.shipments": {
+      "kind": "entity",
+      "includes": [
+        "Shipment"
+      ],
+      "elements": {
+        "up_": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "SalesOrders",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "shipmentNo": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "lines": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "OrderLine",
+          "target": "SalesOrders.shipments.lines",
+          "on": [
+            {
+              "ref": [
+                "lines",
+                "up_"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SalesOrders.shipments.lines": {
+      "kind": "entity",
+      "includes": [
+        "OrderLine"
+      ],
+      "elements": {
+        "up_": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "SalesOrders.shipments",
+          "keys": [
+            {
+              "ref": [
+                "up_"
+              ]
+            },
+            {
+              "ref": [
+                "shipmentNo"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "lineNo": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "product": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "Products",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

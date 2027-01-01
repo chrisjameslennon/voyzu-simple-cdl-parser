@@ -1,0 +1,1877 @@
+{
+  "sapVersion": "7.1.1",
+  "metadataAllowlist": [
+    "meta.creator"
+  ],
+  "knownDifferences": [
+    {
+      "feature": "%",
+      "reason": "Allowed by Simple CDL; SAP 7.1.1 rejects this operator. Tested without a SAP golden."
+    }
+  ],
+  "fixtures": [
+    {
+      "file": "annotations/annotation-dotted-names.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-dotted-names.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-flag.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-flag.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-placement.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-placement.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-propagation-aspect.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-propagation-aspect.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-propagation-derived-type.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-propagation-derived-type.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-propagation-override.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-propagation-override.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-propagation-projection.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-propagation-projection.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-propagation-type.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-propagation-type.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "annotations/annotation-values.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "annotations/annotation-values.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/association-cascade.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/association-cascade/association-cascade.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/cascade-inheritance.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/cascade-inheritance/cascade-inheritance.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/composite-foreign-key.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/composite-foreign-key/composite-foreign-key.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/composition-02.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/composition-02.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/composition-cascade.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/composition-cascade/composition-cascade.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/composition.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/composition.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/constraint-deferral.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/constraint-deferral/constraint-deferral.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/constraint-naming.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/constraint-naming/constraint-naming.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/constraint-placement.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/constraint-placement/constraint-placement.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/cyclic-associations.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/explicit-up-association.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/integrity-db.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/integrity-db/integrity-db.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/integrity-default.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/integrity-default/integrity-default.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/integrity-false.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/integrity-false/integrity-false.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/integrity-inheritance.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/integrity-inheritance/integrity-inheritance.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/integrity-rt.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/integrity-rt/integrity-rt.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/integrity-true.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/integrity-true/integrity-true.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedAssociation-02.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedAssociation-02.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedAssociation-03.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedAssociation-03.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedAssociation-04.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedAssociation-04.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedAssociation-05.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedAssociation-05.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedAssociation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedAssociation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedAssociationMultiple.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedAssociationMultiple.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedCompositionAspect-02.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedCompositionAspect-02.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedCompositionAspect.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedCompositionAspect.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedCompositionInline.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedCompositionInline.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/managedCompositionNested.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/managedCompositionNested.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/manyToManyJunction-02.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/manyToManyJunction-02.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/manyToManyJunction-03.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/manyToManyJunction-03.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/manyToManyJunction.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/manyToManyJunction.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/mixedRelationships.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/mixedRelationships.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "associations/structured-foreign-key.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "associations/.generated/structured-foreign-key/structured-foreign-key.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/comment-doc-propagation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "comments/sap-cdl-comment-fixtures/comment-doc-propagation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/commentBlock.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "comments/sap-cdl-comment-fixtures/commentBlock.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/commentDoc.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "comments/sap-cdl-comment-fixtures/commentDoc.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/commentLine.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "comments/sap-cdl-comment-fixtures/commentLine.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/bivalent-equality.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/bivalent-equality/bivalent-equality.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/bivalent-inequality.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/bivalent-inequality/bivalent-inequality.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/enum-default.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/enum-default/enum-default.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/expression-rendering.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/expression-rendering/expression-rendering.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/key-nullability.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/key-nullability/key-nullability.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/nonstored-calculation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/nonstored-calculation/nonstored-calculation.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/primary-key.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/primary-key/primary-key.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/stored-calculation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/stored-calculation/stored-calculation.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/timestamp-current.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/timestamp-current/timestamp-current.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/timestamp-now.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/timestamp-now/timestamp-now.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/unique-constraint.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/unique-constraint/unique-constraint.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "constraints-and-values/virtual-element.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "constraints-and-values/.generated/virtual-element/virtual-element.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/array-scalar.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/array-scalar/array-scalar.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/array-structured.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/array-structured/array-structured.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/boolean.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/boolean/boolean.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/date.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/date/date.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/double.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/double/double.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/enumDefault.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/enumDefault.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/enumInteger.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/enumInteger.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/enumString.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/enumString.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/enumStringExplicit.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/enumStringExplicit.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/inlineEnum.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/inlineEnum.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/integer.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/integer/integer.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/large-string.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/large-string/large-string.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/map.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/map/map.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/named-type-chain.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/string-default-length.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/string-default-length/string-default-length.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/string-length.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/string-length/string-length.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/structuredTypeNested.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/structuredTypeNested.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/time.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/time/time.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/timestamp.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/timestamp/timestamp.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeArrayNamed.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeArrayNamed.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeArrayScalar.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeArrayScalar.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeArrayStructured.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeArrayStructured.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeDerived.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeDerived.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeOfSameEntityElement.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeOfSameEntityElement.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeReferenceElement.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeReferenceElement.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeScalar.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeScalar.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/typeStructured.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/typeStructured.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "data-types/uuid.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "data-types/.generated/uuid/uuid.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/annotations/annotation-targets.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/annotations/annotation-targets.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/association-to-many.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedFeatureError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/context.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedDefinitionError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/cyclic-aspect.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "CircularReferenceError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/cyclic-type-of.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "CircularReferenceError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/cyclic-type.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "CircularReferenceError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/binary.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/date-time.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/decimal-float.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/integer64.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/large-binary.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/uint8.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/data-types/vector.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedTypeError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/duplicate-definition.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "DuplicateDefinitionError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/duplicate-element.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "DuplicateDefinitionError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/duplicate-enum.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "DuplicateDefinitionError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/imports/importProjectionParameters.cds",
+      "dependencies": [
+        "projections/project-named-elements.cds",
+        "expected-failures/services/projectionParameters.cds"
+      ],
+      "outcome": "excluded",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/invalid-calculation.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "CdlSyntaxError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/invalid-default.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "InvalidDefinitionError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/literals/literalArrayWillError.cds",
+      "dependencies": [],
+      "outcome": "invalid",
+      "diagnostics": [],
+      "errorType": "CdlSyntaxError"
+    },
+    {
+      "file": "expected-failures/literals/literalDecimal.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/literals/literalDecimal.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedTypeError"
+    },
+    {
+      "file": "expected-failures/literals/literalRecordWillFail.cds",
+      "dependencies": [],
+      "outcome": "invalid",
+      "diagnostics": [],
+      "errorType": "CdlSyntaxError"
+    },
+    {
+      "file": "expected-failures/missing-import.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "ImportError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/negative-length.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "InvalidDefinitionError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/projection-alias.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedFeatureError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/projection-relationship.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedFeatureError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/select-query.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnsupportedFeatureError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/services/projectionParameters.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/services/projectionParameters.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/services/serviceActions.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/services/serviceActions.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/services/serviceDefinition.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/services/serviceDefinition.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/services/serviceEvents.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/services/serviceEvents.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/services/serviceFunctions.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/services/serviceFunctions.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/services/serviceMixed.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/services/serviceMixed.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/syntax-missing-type.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "CdlSyntaxError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "diagnostics": [],
+      "errorType": "UnresolvedReferenceError"
+    },
+    {
+      "file": "expected-failures/unknown-calculation-reference.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnresolvedReferenceError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/unknown-type.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "errorType": "UnresolvedReferenceError",
+      "diagnostics": []
+    },
+    {
+      "file": "expected-failures/validation/validation-action-parameters.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/validation/validation-action-parameters.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/validation/validation-action-structured-parameter.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/validation/validation-action-structured-parameter.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/validation/validation-function-parameters.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/validation/validation-function-parameters.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedDefinitionError"
+    },
+    {
+      "file": "expected-failures/validation/validation-range-decimal.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "golden": "expected-failures/validation/validation-range-decimal.csn.json",
+      "diagnostics": [],
+      "errorType": "UnsupportedTypeError"
+    },
+    {
+      "file": "expected-failures/validation/validation-range-open.cds",
+      "dependencies": [],
+      "outcome": "excluded",
+      "diagnostics": [],
+      "errorType": "UnsupportedFeatureError"
+    },
+    {
+      "file": "expressions/expressionArithmetic.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionArithmetic.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expressions/expressionCase.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionCase.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expressions/expressionComparison.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionComparison.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expressions/expressionLiterals.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionLiterals.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expressions/expressionNullAndString.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionNullAndString.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expressions/expressionRangeAndLogical.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionRangeAndLogical.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "expressions/expressionTernary.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "expressions/expressionTernary.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "general/annotate-and-extend.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/column-order.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "general/.generated/column-order/column-order.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "general/comment-capture-off.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/composite-key-association.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/documentation-comments.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "general/.generated/documentation-comments/documentation-comments.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "general/forward-element-type.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/literal-formatting.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "general/.generated/literal-formatting/literal-formatting.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "general/nested-annotations.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/precedence.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/projection-extension.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/quoted-identifiers.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "general/sql-formatting.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "general/.generated/sql-formatting/sql-formatting.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "general/statement-order.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "general/.generated/statement-order/statement-order.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "identifiers/identifier-length-63.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/identifier-length-63/identifier-length-63.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "identifiers/identifier-length-64.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/identifier-length-64/identifier-length-64.sap.csn.json",
+      "diagnostics": [],
+      "normalSqlError": "PostgreSQL identifiers must fit within 63 bytes"
+    },
+    {
+      "file": "identifiers/identifier-length-utf8.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/identifier-length-utf8/identifier-length-utf8.sap.csn.json",
+      "diagnostics": [],
+      "normalSqlError": "PostgreSQL identifiers must fit within 63 bytes"
+    },
+    {
+      "file": "identifiers/namespace-flattening.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/namespace-flattening/namespace-flattening.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "identifiers/reserved-words.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/reserved-words/reserved-words.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "identifiers/special-characters.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/special-characters/special-characters.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "identifiers/structured-flattening.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "identifiers/.generated/structured-flattening/structured-flattening.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "imports/importAspectIntoEntity.cds",
+      "dependencies": [
+        "annotations/annotation-propagation-aspect.cds",
+        "associations/managedAssociation.cds"
+      ],
+      "outcome": "supported",
+      "golden": "imports/importAspectIntoEntity.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "imports/importCalculatedEntity.cds",
+      "dependencies": [
+        "expressions/expressionArithmetic.cds"
+      ],
+      "outcome": "supported",
+      "golden": "imports/importCalculatedEntity.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "imports/importLiteralAndDocumentedTypes.cds",
+      "dependencies": [
+        "literals/literalString.cds",
+        "comments/sap-cdl-comment-fixtures/commentDoc.cds"
+      ],
+      "outcome": "supported",
+      "golden": "imports/importLiteralAndDocumentedTypes.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "imports/importNamespaceAlias.cds",
+      "dependencies": [
+        "types-aspects-entities/namespace-basic.cds"
+      ],
+      "outcome": "supported",
+      "golden": "imports/importNamespaceAlias.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "imports/importNamespacedAspectsAndValidation.cds",
+      "dependencies": [
+        "types-aspects-entities/namespace-aspect-mixed.cds",
+        "validation/validation-named-type-range.cds"
+      ],
+      "outcome": "supported",
+      "golden": "imports/importNamespacedAspectsAndValidation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalArray.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalArray.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalEscapedString.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalEscapedString.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalExponentInteger.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalExponentInteger.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalExponentSmall.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalExponentSmall.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalFalse.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalFalse.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalInteger.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalInteger.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalNull.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalNull.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalRecord.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalRecord.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalString.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalString.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "literals/literalTrue.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "literals/literalTrue.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/calculated-association-path.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/.generated/calculated-association-path/calculated-association-path.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/calculation-chained.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/calculation-nonstored-excluded.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/calculation-nonstored-included.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/calculation-stored-excluded.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/calculation-stored-included.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/join-aliases.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/.generated/join-aliases/join-aliases.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/project-everything-excluding.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/project-everything-excluding.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/project-everything-explicit-star.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/project-everything-explicit-star.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/project-everything-implicit.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/project-everything-implicit.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/project-named-elements.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/project-named-elements.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/projection-column-order.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/.generated/projection-column-order/projection-column-order.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/view-alias.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/.generated/view-alias/view-alias.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "projections/view-dependencies.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "projections/.generated/view-dependencies/view-dependencies.sap.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/aspectBasic.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/aspectBasic.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/aspectIncludesAspect.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/aspectIncludesAspect.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/aspectIncludesType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/aspectIncludesType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/aspectUsesArrayType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/aspectUsesArrayType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/aspectUsesNamedType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/aspectUsesNamedType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/aspectUsesStructuredType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/aspectUsesStructuredType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/constraintNotNull.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/constraintNotNull.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/defaultElement.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/defaultElement.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/defaultType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/defaultType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityAspectAndNamedTypes.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityAspectAndNamedTypes.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityAspectArrayEnumDefault.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityAspectArrayEnumDefault.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityBasic.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityBasic.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityDeepMixedModel.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityDeepMixedModel.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesAspectColon.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityIncludesAspectColon.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesAspectExtend.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityIncludesAspectExtend.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesCompositeAspect.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityIncludesCompositeAspect.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesStructuredType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityIncludesStructuredType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesTwoAspects.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityIncludesTwoAspects.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityInlineStructuredType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityInlineStructuredType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityKey.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityKey.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityMultipleKeys.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityMultipleKeys.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityTwoAspectsAndStructuredType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityTwoAspectsAndStructuredType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityUsesArrayType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityUsesArrayType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityUsesEnumType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityUsesEnumType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityUsesNamedType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityUsesNamedType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/entityUsesStructuredType.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/entityUsesStructuredType.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/namespace-aspect-mixed.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/namespace-aspect-mixed.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/namespace-basic.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/namespace-basic.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/typeIncludesAspect.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/typeIncludesAspect.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "types-aspects-entities/typeIncludesTwoAspects.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "types-aspects-entities/typeIncludesTwoAspects.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/transport-contracts.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-aspect-propagation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-aspect-propagation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-aspect-type-combination.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-aspect-type-combination.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-collection-element-type.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-collection-element-type.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-collection-mandatory.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-collection-mandatory.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-enum.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-enum.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-format-email.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-format-email.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-format-message.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-format-message.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-format.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-format.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-inline-enum.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-inline-enum.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-inline-structured.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-inline-structured.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-integrity-disabled.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-integrity-disabled.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-integrity-enabled.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-integrity-enabled.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-mandatory-message.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-mandatory-message.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-mandatory.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-mandatory.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-mixed.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-mixed.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-named-type-format.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-named-type-format.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-named-type-range.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-named-type-range.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-not-null-vs-mandatory.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-not-null-vs-mandatory.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-not-null.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-not-null.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-projection-propagation.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-projection-propagation.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-projection-subset.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-projection-subset.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-range-integer.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-range-integer.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-range-message.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-range-message.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-readonly-mandatory-combination.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-readonly-mandatory-combination.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-readonly.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-readonly.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-structured.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-structured.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-target-multiple.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-target-multiple.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "validation/validation-target.cds",
+      "dependencies": [],
+      "outcome": "supported",
+      "golden": "validation/validation-target.csn.json",
+      "diagnostics": []
+    },
+    {
+      "file": "transports/plain.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/deny-create.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/deny-update.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/deny-create-and-update.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/deny-delete.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/deny-write.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/mandatory-create.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/mandatory-update.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/mandatory-create-and-update.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/mandatory-create-non-null.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/mandatory-update-non-null.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/mandatory-create-and-update-non-null.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/readme-customer.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/readme-customer-not-null.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/sql-not-null-only.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/sql-not-null-mandatory.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/structured-object.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/entity-deny-write.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/entity-deny-update.cds",
+      "outcome": "supported"
+    },
+    {
+      "file": "transports/invalid-mandatory-create-denied.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-mandatory-update-denied.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-mandatory-both-deny-create.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-mandatory-both-deny-update.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-mandatory-both-deny-both.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-mandatory-both-deny-write.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-separate-deny-create-update.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-separate-mandatory-create-update.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-entity-mandatory.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-entity-deny-delete.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    },
+    {
+      "file": "transports/invalid-non-boolean.cds",
+      "outcome": "rejected",
+      "errorType": "InvalidDefinitionError",
+      "errorStage": "transport"
+    }
+  ]
+}

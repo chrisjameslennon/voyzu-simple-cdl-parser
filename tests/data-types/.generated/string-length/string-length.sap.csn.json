@@ -1,0 +1,23 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare Explicit string length.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "value": {
+          "type": "cds.String",
+          "length": 12
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,19 @@
+{
+  "definitions": {
+    "Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "CustomerCode": {
+      "kind": "type",
+      "type": "Code",
+      "length": 45
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

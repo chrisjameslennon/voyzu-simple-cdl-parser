@@ -1,0 +1,27 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare CSN and SQL rendering of the $now default.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "created": {
+          "type": "cds.Timestamp",
+          "default": {
+            "ref": [
+              "$now"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

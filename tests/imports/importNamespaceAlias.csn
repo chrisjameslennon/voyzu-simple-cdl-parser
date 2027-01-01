@@ -1,0 +1,52 @@
+{
+  "definitions": {
+    "voyzu.customer.Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "CustomerReferences": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "type": "voyzu.customer.Code"
+        },
+        "customer": {
+          "type": "cds.Association",
+          "target": "voyzu.customer.Customer",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "voyzu.customer.Customer": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "type": "voyzu.customer.Code"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

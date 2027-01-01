@@ -1,0 +1,35 @@
+{
+  "definitions": {
+    "GeoPoint": {
+      "kind": "type",
+      "elements": {
+        "latitude": {
+          "type": "cds.Decimal",
+          "precision": 9,
+          "scale": 6
+        },
+        "longitude": {
+          "type": "cds.Decimal",
+          "precision": 9,
+          "scale": 6
+        }
+      }
+    },
+    "Address": {
+      "kind": "type",
+      "elements": {
+        "street": {
+          "type": "cds.String"
+        },
+        "location": {
+          "type": "GeoPoint"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

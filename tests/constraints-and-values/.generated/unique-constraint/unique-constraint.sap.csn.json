@@ -1,0 +1,33 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare name, placement and column order of a named multi-column unique constraint.",
+      "@assert.unique.pair": [
+        {
+          "=": "b"
+        },
+        {
+          "=": "a"
+        }
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "a": {
+          "type": "cds.Integer"
+        },
+        "b": {
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

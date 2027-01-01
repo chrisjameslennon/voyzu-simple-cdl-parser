@@ -1,0 +1,26 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare implicit NOT NULL for key columns and explicit NOT NULL for other columns.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "required": {
+          "type": "cds.Integer",
+          "notNull": true
+        },
+        "optional": {
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

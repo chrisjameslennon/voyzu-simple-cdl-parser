@@ -1,0 +1,22 @@
+EXPECTED: compiler rejection / no CSN output.
+
+Reason:
+The source attempts to use the CDL record literal
+
+  { foo:'boo', bar:'car' }
+
+as the default for a multi-field structured type. SAP CDS compiler 7.1.1
+rejects the opening `{` because record literal syntax is not accepted in a
+default expression. It also reports that a constant expression or variable
+is expected. This fixture does not establish a semantic restriction on
+multi-leaf structured defaults: parsing fails first.
+
+This fixture is intentionally retained because the record IS a valid CDL
+literal in contexts that accept record literals; it simply cannot be tested
+like-for-like using the same `type ... default ...` pattern as the scalar
+literals.
+
+Observed diagnostics (SAP CDS compiler 7.1.1):
+literalRecordWillFail.cds:13:65-66: Error[syntax-unexpected-token]: Mismatched ‘{’, expecting ‹Value›, ‘(’, ‘case’, ‘exists’, ‘not’
+literalRecordWillFail.cds:13:67-70: Error[ref-expecting-const]: A constant expression or variable is expected here (in type:“literalRecordWillFail”)
+literalRecordWillFail.cds:13:70-71: Error[syntax-unexpected-token]: Mismatched ‘:’, expecting ‹Comparison›, ‹Operator›, ‘.’, ‘;’, ‘(’, ‘[’, ‘?’, ‘@’, ‘and’, ‘between’, ‘in’, ‘is’, ‘like’, ‘not’, ‘null’, ‘or’, ‘over’, ‹EOF›

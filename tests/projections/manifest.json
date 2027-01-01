@@ -1,0 +1,59 @@
+{
+  "section": "Views & Projections",
+  "source": "https://cap.cloud.sap/docs/cds/cdl#views--projections",
+  "csn_spec": "https://cap.cloud.sap/docs/cds/csn#projections",
+  "simple_cdl_scope": {
+    "views": "not supported",
+    "projections": [
+      "project everything",
+      "project named elements",
+      "project everything excluding named elements"
+    ],
+    "excluded": [
+      "as select from / views",
+      "field renaming",
+      "projection expressions",
+      "joins",
+      "unions",
+      "subqueries",
+      "where/group by/having/order by/limit"
+    ]
+  },
+  "input_extension": ".cds",
+  "self_contained": true,
+  "imports": false,
+  "expected_output": "normalized inferred CSN JSON",
+  "normalization": [
+    "Compiler/version metadata omitted.",
+    "Source locations and non-semantic helper properties omitted.",
+    "Inferred projected element signatures are included to make each fixture useful to downstream generators."
+  ],
+  "fixtures": [
+    {
+      "name": "project-everything-implicit",
+      "input": "project-everything-implicit.cds",
+      "expected": "project-everything-implicit.csn.json",
+      "note": "Project every element by omitting the projection body.",
+      "normalization": "None: captured compiler output including metadata."
+    },
+    {
+      "name": "project-everything-explicit-star",
+      "input": "project-everything-explicit-star.cds",
+      "expected": "project-everything-explicit-star.csn.json",
+      "note": "Project every element with an explicit *.",
+      "normalization": "None: captured compiler output including metadata."
+    },
+    {
+      "name": "project-named-elements",
+      "input": "project-named-elements.cds",
+      "expected": "project-named-elements.csn.json",
+      "note": "Simple CDL supported form: explicitly project named elements."
+    },
+    {
+      "name": "project-everything-excluding",
+      "input": "project-everything-excluding.cds",
+      "expected": "project-everything-excluding.csn.json",
+      "note": "Simple CDL supported form: project * and exclude named elements."
+    }
+  ]
+}

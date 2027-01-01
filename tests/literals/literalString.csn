@@ -1,0 +1,16 @@
+{
+  "definitions": {
+    "literalString": {
+      "kind": "type",
+      "type": "cds.String",
+      "default": {
+        "val": "A string's literal"
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

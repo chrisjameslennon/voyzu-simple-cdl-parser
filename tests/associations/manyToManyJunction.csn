@@ -1,0 +1,69 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "PriceLists": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "PriceListItems": {
+      "kind": "entity",
+      "elements": {
+        "product": {
+          "type": "cds.Association",
+          "target": "Products",
+          "@assert.integrity": "DB",
+          "key": true,
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "priceList": {
+          "type": "cds.Association",
+          "target": "PriceLists",
+          "@assert.integrity": "DB",
+          "key": true,
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

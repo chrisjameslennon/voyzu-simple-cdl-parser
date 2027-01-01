@@ -1,0 +1,40 @@
+{
+  "namespace": "erp",
+  "definitions": {
+    "erp.Target": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    },
+    "erp.Source": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "target": {
+          "type": "cds.Association",
+          "target": "erp.Target",
+          "@assert.integrity": true,
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

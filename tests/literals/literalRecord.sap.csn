@@ -1,0 +1,15 @@
+{
+  "definitions": {
+    "literalRecord": {
+      "kind": "type",
+      "@value.foo": "boo",
+      "@value.bar": "car",
+      "type": "cds.String"
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

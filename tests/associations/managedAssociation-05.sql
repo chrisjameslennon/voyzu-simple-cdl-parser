@@ -1,0 +1,19 @@
+CREATE TABLE OptionLists (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE OptionValues (
+  ID INTEGER NOT NULL,
+  code VARCHAR(255),
+  label VARCHAR(255),
+  optionList_ID INTEGER,
+  PRIMARY KEY(ID)
+);
+
+ALTER TABLE OptionValues
+ADD CONSTRAINT c__OptionValues_optionList
+FOREIGN KEY(optionList_ID)
+REFERENCES OptionLists(ID)
+DEFERRABLE INITIALLY DEFERRED;

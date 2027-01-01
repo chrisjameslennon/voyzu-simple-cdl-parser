@@ -1,0 +1,10 @@
+EXPECTED: compiler warning / compilation succeeds.
+
+Reason:
+The default references #junk, but Status defines only active and inactive.
+SAP CDS compiler 7.1.1 reports ref-undefined-enum as a warning,
+not an error. Compilation still produces CSN, with the unresolved default
+represented as { "#": "junk" } and no resolved val property.
+
+Observed diagnostics (SAP CDS compiler 7.1.1):
+entityAspectArrayEnumDefaultWillWarn.cds:16:28-32: Warning[ref-undefined-enum]: Enum symbol “junk” is not defined in “Status” (in entity:“Customer”/element:“status”)

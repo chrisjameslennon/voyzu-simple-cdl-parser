@@ -1,0 +1,1098 @@
+{
+  "compiler": "Voyzu Simple CDL compiler",
+  "dialect": "postgres",
+  "integrity": "runtime",
+  "summary": {
+    "sources": 146,
+    "generated": 104,
+    "empty": 37,
+    "matches": 141,
+    "mismatches": 0,
+    "expectedFailures": 5,
+    "unexpectedFailures": 0
+  },
+  "results": [
+    {
+      "input": "tests/annotations/annotation-dotted-names.cds",
+      "output": "tests/annotations/annotation-dotted-names.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-flag.cds",
+      "output": "tests/annotations/annotation-flag.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-placement.cds",
+      "output": "tests/annotations/annotation-placement.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-aspect.cds",
+      "output": "tests/annotations/annotation-propagation-aspect.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-derived-type.cds",
+      "output": "tests/annotations/annotation-propagation-derived-type.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-override.cds",
+      "output": "tests/annotations/annotation-propagation-override.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-projection.cds",
+      "output": "tests/annotations/annotation-propagation-projection.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-type.cds",
+      "output": "tests/annotations/annotation-propagation-type.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-targets.cds",
+      "output": "tests/annotations/annotation-targets.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/annotations/annotation-values.cds",
+      "output": "tests/annotations/annotation-values.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/composition-02.cds",
+      "output": "tests/associations/composition-02.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/composition.cds",
+      "output": "tests/associations/composition.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedAssociation-02.cds",
+      "output": "tests/associations/managedAssociation-02.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedAssociation-03.cds",
+      "output": "tests/associations/managedAssociation-03.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedAssociation-04.cds",
+      "output": "tests/associations/managedAssociation-04.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedAssociation-05.cds",
+      "output": "tests/associations/managedAssociation-05.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedAssociation.cds",
+      "output": "tests/associations/managedAssociation.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedAssociationMultiple.cds",
+      "output": "tests/associations/managedAssociationMultiple.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedCompositionAspect-02.cds",
+      "output": "tests/associations/managedCompositionAspect-02.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedCompositionAspect.cds",
+      "output": "tests/associations/managedCompositionAspect.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedCompositionInline.cds",
+      "output": "tests/associations/managedCompositionInline.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/managedCompositionNested.cds",
+      "output": "tests/associations/managedCompositionNested.sql",
+      "status": "generated",
+      "statements": 4,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/manyToManyJunction-02.cds",
+      "output": "tests/associations/manyToManyJunction-02.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/manyToManyJunction-03.cds",
+      "output": "tests/associations/manyToManyJunction-03.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/manyToManyJunction.cds",
+      "output": "tests/associations/manyToManyJunction.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/associations/mixedRelationships.cds",
+      "output": "tests/associations/mixedRelationships.sql",
+      "status": "generated",
+      "statements": 8,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.cds",
+      "output": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.cds",
+      "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.cds",
+      "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/commentBlock.cds",
+      "output": "tests/comments/sap-cdl-comment-fixtures/commentBlock.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/commentDoc.cds",
+      "output": "tests/comments/sap-cdl-comment-fixtures/commentDoc.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/commentLine.cds",
+      "output": "tests/comments/sap-cdl-comment-fixtures/commentLine.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionArithmetic.cds",
+      "output": "tests/expressions/expressionArithmetic.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionCase.cds",
+      "output": "tests/expressions/expressionCase.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionComparison.cds",
+      "output": "tests/expressions/expressionComparison.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionLiterals.cds",
+      "output": "tests/expressions/expressionLiterals.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionNullAndString.cds",
+      "output": "tests/expressions/expressionNullAndString.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionRangeAndLogical.cds",
+      "output": "tests/expressions/expressionRangeAndLogical.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/expressions/expressionTernary.cds",
+      "output": "tests/expressions/expressionTernary.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/imports/importAspectIntoEntity.cds",
+      "output": "tests/imports/importAspectIntoEntity.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/imports/importCalculatedEntity.cds",
+      "output": "tests/imports/importCalculatedEntity.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/imports/importLiteralAndDocumentedTypes.cds",
+      "output": "tests/imports/importLiteralAndDocumentedTypes.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/imports/importNamespaceAlias.cds",
+      "output": "tests/imports/importNamespaceAlias.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/imports/importNamespacedAspectsAndValidation.cds",
+      "output": "tests/imports/importNamespacedAspectsAndValidation.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/imports/importProjectionParameters.cds",
+      "status": "failed",
+      "expected": true,
+      "diagnostics": [
+        {
+          "code": "unsupported-service-entity",
+          "severity": "error",
+          "message": "Simple CDL does not support entity exposure in services",
+          "span": {
+            "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/imports/importProjectionParameters.cds",
+            "offset": 304,
+            "line": 6,
+            "column": 3
+          }
+        }
+      ],
+      "existingOutputs": "not refreshed"
+    },
+    {
+      "input": "tests/literals/literalArray.cds",
+      "output": "tests/literals/literalArray.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalArrayWillError.cds",
+      "status": "failed",
+      "expected": true,
+      "diagnostics": [
+        {
+          "code": "syntax-error",
+          "severity": "error",
+          "message": "Expecting token of type --> Atom <-- but found --> '[' <--",
+          "span": {
+            "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/literals/literalArrayWillError.cds",
+            "offset": 410,
+            "line": 8,
+            "column": 64
+          }
+        }
+      ],
+      "existingOutputs": "not refreshed"
+    },
+    {
+      "input": "tests/literals/literalDecimal.cds",
+      "output": "tests/literals/literalDecimal.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalEscapedString.cds",
+      "output": "tests/literals/literalEscapedString.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalExponentInteger.cds",
+      "output": "tests/literals/literalExponentInteger.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalExponentSmall.cds",
+      "output": "tests/literals/literalExponentSmall.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalFalse.cds",
+      "output": "tests/literals/literalFalse.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalInteger.cds",
+      "output": "tests/literals/literalInteger.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalNull.cds",
+      "output": "tests/literals/literalNull.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalRecord.cds",
+      "output": "tests/literals/literalRecord.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalRecordWillFail.cds",
+      "status": "failed",
+      "expected": true,
+      "diagnostics": [
+        {
+          "code": "syntax-error",
+          "severity": "error",
+          "message": "Expecting token of type --> Atom <-- but found --> '{' <--",
+          "span": {
+            "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/literals/literalRecordWillFail.cds",
+            "offset": 464,
+            "line": 13,
+            "column": 65
+          }
+        }
+      ],
+      "existingOutputs": "not refreshed"
+    },
+    {
+      "input": "tests/literals/literalString.cds",
+      "output": "tests/literals/literalString.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/literals/literalTrue.cds",
+      "output": "tests/literals/literalTrue.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/projections/project-everything-excluding.cds",
+      "output": "tests/projections/project-everything-excluding.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/projections/project-everything-explicit-star.cds",
+      "output": "tests/projections/project-everything-explicit-star.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/projections/project-everything-implicit.cds",
+      "output": "tests/projections/project-everything-implicit.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/projections/project-named-elements.cds",
+      "output": "tests/projections/project-named-elements.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/services/projectionParameters.cds",
+      "output": "tests/services/projectionParameters.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/services/serviceActions.cds",
+      "output": "tests/services/serviceActions.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/services/serviceDefinition.cds",
+      "output": "tests/services/serviceDefinition.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/services/serviceEvents.cds",
+      "output": "tests/services/serviceEvents.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/services/serviceFunctions.cds",
+      "output": "tests/services/serviceFunctions.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/services/serviceMixed.cds",
+      "output": "tests/services/serviceMixed.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectBasic.cds",
+      "output": "tests/types-aspects-entities/aspectBasic.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectIncludesAspect.cds",
+      "output": "tests/types-aspects-entities/aspectIncludesAspect.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectIncludesType.cds",
+      "output": "tests/types-aspects-entities/aspectIncludesType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectUsesArrayType.cds",
+      "output": "tests/types-aspects-entities/aspectUsesArrayType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectUsesNamedType.cds",
+      "output": "tests/types-aspects-entities/aspectUsesNamedType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectUsesStructuredType.cds",
+      "output": "tests/types-aspects-entities/aspectUsesStructuredType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/constraintNotNull.cds",
+      "output": "tests/types-aspects-entities/constraintNotNull.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/defaultElement.cds",
+      "output": "tests/types-aspects-entities/defaultElement.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/defaultType.cds",
+      "output": "tests/types-aspects-entities/defaultType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityAspectAndNamedTypes.cds",
+      "output": "tests/types-aspects-entities/entityAspectAndNamedTypes.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityAspectArrayEnumDefault.cds",
+      "output": "tests/types-aspects-entities/entityAspectArrayEnumDefault.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds",
+      "status": "failed",
+      "expected": true,
+      "diagnostics": [
+        {
+          "code": "enum-undefined",
+          "severity": "error",
+          "message": "Unknown enum symbol junk",
+          "span": {
+            "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds",
+            "offset": 229,
+            "line": 16,
+            "column": 3
+          }
+        }
+      ],
+      "existingOutputs": "not refreshed"
+    },
+    {
+      "input": "tests/types-aspects-entities/entityBasic.cds",
+      "output": "tests/types-aspects-entities/entityBasic.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityDeepMixedModel.cds",
+      "output": "tests/types-aspects-entities/entityDeepMixedModel.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesAspectColon.cds",
+      "output": "tests/types-aspects-entities/entityIncludesAspectColon.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesAspectExtend.cds",
+      "output": "tests/types-aspects-entities/entityIncludesAspectExtend.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesCompositeAspect.cds",
+      "output": "tests/types-aspects-entities/entityIncludesCompositeAspect.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesStructuredType.cds",
+      "output": "tests/types-aspects-entities/entityIncludesStructuredType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesTwoAspects.cds",
+      "output": "tests/types-aspects-entities/entityIncludesTwoAspects.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityInlineStructuredType.cds",
+      "output": "tests/types-aspects-entities/entityInlineStructuredType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityKey.cds",
+      "output": "tests/types-aspects-entities/entityKey.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityMultipleKeys.cds",
+      "output": "tests/types-aspects-entities/entityMultipleKeys.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.cds",
+      "output": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesArrayType.cds",
+      "output": "tests/types-aspects-entities/entityUsesArrayType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesEnumType.cds",
+      "output": "tests/types-aspects-entities/entityUsesEnumType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesNamedType.cds",
+      "output": "tests/types-aspects-entities/entityUsesNamedType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesStructuredType.cds",
+      "output": "tests/types-aspects-entities/entityUsesStructuredType.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/enumDefault.cds",
+      "output": "tests/types-aspects-entities/enumDefault.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/enumInteger.cds",
+      "output": "tests/types-aspects-entities/enumInteger.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/enumString.cds",
+      "output": "tests/types-aspects-entities/enumString.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/enumStringExplicit.cds",
+      "output": "tests/types-aspects-entities/enumStringExplicit.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/inlineEnum.cds",
+      "output": "tests/types-aspects-entities/inlineEnum.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/namespace-aspect-mixed.cds",
+      "output": "tests/types-aspects-entities/namespace-aspect-mixed.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/namespace-basic.cds",
+      "output": "tests/types-aspects-entities/namespace-basic.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/structuredTypeNested.cds",
+      "output": "tests/types-aspects-entities/structuredTypeNested.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeArrayNamed.cds",
+      "output": "tests/types-aspects-entities/typeArrayNamed.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeArrayScalar.cds",
+      "output": "tests/types-aspects-entities/typeArrayScalar.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeArrayStructured.cds",
+      "output": "tests/types-aspects-entities/typeArrayStructured.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeDerived.cds",
+      "output": "tests/types-aspects-entities/typeDerived.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeIncludesAspect.cds",
+      "output": "tests/types-aspects-entities/typeIncludesAspect.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeIncludesTwoAspects.cds",
+      "output": "tests/types-aspects-entities/typeIncludesTwoAspects.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeOfSameEntityElement.cds",
+      "output": "tests/types-aspects-entities/typeOfSameEntityElement.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeReferenceElement.cds",
+      "output": "tests/types-aspects-entities/typeReferenceElement.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeScalar.cds",
+      "output": "tests/types-aspects-entities/typeScalar.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/types-aspects-entities/typeStructured.cds",
+      "output": "tests/types-aspects-entities/typeStructured.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-action-parameters.cds",
+      "output": "tests/validation/validation-action-parameters.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-action-structured-parameter.cds",
+      "output": "tests/validation/validation-action-structured-parameter.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-aspect-propagation.cds",
+      "output": "tests/validation/validation-aspect-propagation.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-aspect-type-combination.cds",
+      "output": "tests/validation/validation-aspect-type-combination.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-collection-element-type.cds",
+      "output": "tests/validation/validation-collection-element-type.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-collection-mandatory.cds",
+      "output": "tests/validation/validation-collection-mandatory.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-enum.cds",
+      "output": "tests/validation/validation-enum.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-format-email.cds",
+      "output": "tests/validation/validation-format-email.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-format-message.cds",
+      "output": "tests/validation/validation-format-message.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-format.cds",
+      "output": "tests/validation/validation-format.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-function-parameters.cds",
+      "output": "tests/validation/validation-function-parameters.sql",
+      "status": "empty",
+      "statements": 0,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-inline-enum.cds",
+      "output": "tests/validation/validation-inline-enum.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-inline-structured.cds",
+      "output": "tests/validation/validation-inline-structured.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-integrity-disabled.cds",
+      "output": "tests/validation/validation-integrity-disabled.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-integrity-enabled.cds",
+      "output": "tests/validation/validation-integrity-enabled.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-mandatory-message.cds",
+      "output": "tests/validation/validation-mandatory-message.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-mandatory.cds",
+      "output": "tests/validation/validation-mandatory.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-mixed.cds",
+      "output": "tests/validation/validation-mixed.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-named-type-format.cds",
+      "output": "tests/validation/validation-named-type-format.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-named-type-range.cds",
+      "output": "tests/validation/validation-named-type-range.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-not-null-vs-mandatory.cds",
+      "output": "tests/validation/validation-not-null-vs-mandatory.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-not-null.cds",
+      "output": "tests/validation/validation-not-null.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-projection-propagation.cds",
+      "output": "tests/validation/validation-projection-propagation.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-projection-subset.cds",
+      "output": "tests/validation/validation-projection-subset.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-range-decimal.cds",
+      "output": "tests/validation/validation-range-decimal.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-range-integer.cds",
+      "output": "tests/validation/validation-range-integer.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-range-message.cds",
+      "output": "tests/validation/validation-range-message.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-range-open.cds",
+      "status": "failed",
+      "expected": true,
+      "diagnostics": [
+        {
+          "code": "unsupported-annotation-expression",
+          "severity": "error",
+          "message": "Simple CDL does not support annotation expressions",
+          "span": {
+            "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/validation/validation-range-open.cds",
+            "offset": 95,
+            "line": 6,
+            "column": 19
+          }
+        }
+      ],
+      "existingOutputs": "not refreshed"
+    },
+    {
+      "input": "tests/validation/validation-readonly-mandatory-combination.cds",
+      "output": "tests/validation/validation-readonly-mandatory-combination.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-readonly.cds",
+      "output": "tests/validation/validation-readonly.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-structured.cds",
+      "output": "tests/validation/validation-structured.sql",
+      "status": "generated",
+      "statements": 1,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-target-multiple.cds",
+      "output": "tests/validation/validation-target-multiple.sql",
+      "status": "generated",
+      "statements": 3,
+      "matchesSap": true
+    },
+    {
+      "input": "tests/validation/validation-target.cds",
+      "output": "tests/validation/validation-target.sql",
+      "status": "generated",
+      "statements": 2,
+      "matchesSap": true
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "definitions": {
+    "Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "Address": {
+      "kind": "type",
+      "elements": {
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Tags": {
+      "kind": "type",
+      "items": {
+        "type": "cds.String"
+      }
+    },
+    "Identified": {
+      "kind": "aspect",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "type": "Code",
+          "length": 45
+        }
+      }
+    },
+    "Described": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "MasterData": {
+      "kind": "aspect",
+      "includes": [
+        "Identified",
+        "Coded",
+        "Described"
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "Code",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "MasterData"
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "Code",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "tags": {
+          "type": "Tags"
+        },
+        "active": {
+          "type": "cds.Boolean",
+          "default": {
+            "val": true
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

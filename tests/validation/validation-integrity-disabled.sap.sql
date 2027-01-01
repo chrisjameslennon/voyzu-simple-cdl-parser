@@ -1,0 +1,10 @@
+CREATE TABLE Authors (
+  id INTEGER NOT NULL,
+  PRIMARY KEY(id)
+);
+
+CREATE TABLE Books (
+  id INTEGER NOT NULL,
+  author_id INTEGER,
+  PRIMARY KEY(id)
+);

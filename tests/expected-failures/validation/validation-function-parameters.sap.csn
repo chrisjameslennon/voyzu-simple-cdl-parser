@@ -1,0 +1,25 @@
+{
+  "definitions": {
+    "ContactService": {
+      "kind": "service"
+    },
+    "ContactService.hasContact": {
+      "kind": "function",
+      "params": {
+        "email": {
+          "@mandatory": true,
+          "@assert.format": "^\\S+@\\S+\\.\\S+$",
+          "type": "cds.String"
+        }
+      },
+      "returns": {
+        "type": "cds.Boolean"
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

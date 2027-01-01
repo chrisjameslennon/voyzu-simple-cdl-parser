@@ -1,0 +1,77 @@
+{
+  "definitions": {
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String",
+          "@test.label": "Name"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Named"
+      ],
+      "elements": {
+        "name": {
+          "type": "cds.String",
+          "@test.label": "Name"
+        },
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    },
+    "Customers": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "SalesOrders": {
+      "kind": "entity",
+      "includes": [
+        "Named"
+      ],
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "orderDate": {
+          "type": "cds.Date"
+        },
+        "customer": {
+          "type": "cds.Association",
+          "target": "Customers",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "name": {
+          "type": "cds.String",
+          "@test.label": "Name"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

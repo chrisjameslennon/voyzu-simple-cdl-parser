@@ -1,0 +1,463 @@
+{
+  "sapVersion": "7.1.1",
+  "cases": [
+    {
+      "name": "nested-annotations",
+      "text": "@settings: { label: 'Nested', choices: [1, 'two', {enabled: true, labels: ['a', 'b']}], child: { count: 3 } } type T: String;",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "T": {
+            "kind": "type",
+            "@settings.label": "Nested",
+            "@settings.choices": [
+              1,
+              "two",
+              {
+                "enabled": true,
+                "labels": [
+                  "a",
+                  "b"
+                ]
+              }
+            ],
+            "@settings.child.count": 3,
+            "type": "cds.String"
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "annotate-and-extend",
+      "text": "aspect Named { name: String; } entity E : Named { key id: Integer; } extend E with { extra: String; }; annotate E with @label: 'Entity' { name @label: 'Name'; extra @flags: [true, false]; }; entity P as projection on E { id, name, extra };",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "Named": {
+            "kind": "aspect",
+            "elements": {
+              "name": {
+                "type": "cds.String"
+              }
+            }
+          },
+          "E": {
+            "kind": "entity",
+            "@label": "Entity",
+            "includes": [
+              "Named"
+            ],
+            "elements": {
+              "name": {
+                "@label": "Name",
+                "type": "cds.String"
+              },
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "extra": {
+                "@flags": [
+                  true,
+                  false
+                ],
+                "type": "cds.String"
+              }
+            }
+          },
+          "P": {
+            "kind": "entity",
+            "@label": "Entity",
+            "projection": {
+              "from": {
+                "ref": [
+                  "E"
+                ]
+              },
+              "columns": [
+                {
+                  "ref": [
+                    "id"
+                  ]
+                },
+                {
+                  "ref": [
+                    "name"
+                  ]
+                },
+                {
+                  "ref": [
+                    "extra"
+                  ]
+                }
+              ]
+            },
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "name": {
+                "@label": "Name",
+                "type": "cds.String"
+              },
+              "extra": {
+                "@flags": [
+                  true,
+                  false
+                ],
+                "type": "cds.String"
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "precedence",
+      "text": "entity E { a: Integer; b: Integer; c: Integer; value: Integer = a + b * c stored; grouped: Integer = (a + b) * c stored; negative: Integer = -a stored; choice: Integer = a > 0 ? b > 0 ? 1 : 2 : 3 stored; }",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "a": {
+                "type": "cds.Integer"
+              },
+              "b": {
+                "type": "cds.Integer"
+              },
+              "c": {
+                "type": "cds.Integer"
+              },
+              "value": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "stored": true,
+                  "xpr": [
+                    {
+                      "ref": [
+                        "a"
+                      ]
+                    },
+                    "+",
+                    {
+                      "ref": [
+                        "b"
+                      ]
+                    },
+                    "*",
+                    {
+                      "ref": [
+                        "c"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "grouped": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "stored": true,
+                  "xpr": [
+                    {
+                      "xpr": [
+                        {
+                          "ref": [
+                            "a"
+                          ]
+                        },
+                        "+",
+                        {
+                          "ref": [
+                            "b"
+                          ]
+                        }
+                      ]
+                    },
+                    "*",
+                    {
+                      "ref": [
+                        "c"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "negative": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "stored": true,
+                  "xpr": [
+                    "-",
+                    {
+                      "ref": [
+                        "a"
+                      ]
+                    }
+                  ]
+                }
+              },
+              "choice": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "stored": true,
+                  "xpr": [
+                    "case",
+                    "when",
+                    {
+                      "ref": [
+                        "a"
+                      ]
+                    },
+                    ">",
+                    {
+                      "val": 0
+                    },
+                    "then",
+                    "case",
+                    "when",
+                    {
+                      "ref": [
+                        "b"
+                      ]
+                    },
+                    ">",
+                    {
+                      "val": 0
+                    },
+                    "then",
+                    {
+                      "val": 1
+                    },
+                    "else",
+                    {
+                      "val": 2
+                    },
+                    "end",
+                    "else",
+                    {
+                      "val": 3
+                    },
+                    "end"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "composite-key-association",
+      "text": "entity Target { key a: Integer; key b: String(4); } entity Source { key id: Integer; target: Association to Target; }",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "Target": {
+            "kind": "entity",
+            "elements": {
+              "a": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "b": {
+                "key": true,
+                "type": "cds.String",
+                "length": 4
+              }
+            }
+          },
+          "Source": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "target": {
+                "type": "cds.Association",
+                "target": "Target",
+                "keys": [
+                  {
+                    "ref": [
+                      "a"
+                    ]
+                  },
+                  {
+                    "ref": [
+                      "b"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "forward-element-type",
+      "text": "entity E { first: type of second; second: String(20); }",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "first": {
+                "type": {
+                  "ref": [
+                    "E",
+                    "second"
+                  ]
+                },
+                "length": 20
+              },
+              "second": {
+                "type": "cds.String",
+                "length": 20
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "quoted-identifiers",
+      "text": "entity ![Order Details] { key ![select]: Integer; ![name with space]: String; }",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "Order Details": {
+            "kind": "entity",
+            "elements": {
+              "select": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "name with space": {
+                "type": "cds.String"
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "comment-capture-off",
+      "text": "/** Entity doc */ entity E { /** ID doc */ key id: Integer; }",
+      "docComments": false,
+      "expected": {
+        "definitions": {
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    },
+    {
+      "name": "projection-extension",
+      "text": "entity E { key id: Integer; name: String; } entity P as projection on E { id }; extend projection P with { name };",
+      "docComments": true,
+      "expected": {
+        "definitions": {
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "name": {
+                "type": "cds.String"
+              }
+            }
+          },
+          "P": {
+            "kind": "entity",
+            "projection": {
+              "from": {
+                "ref": [
+                  "E"
+                ]
+              },
+              "columns": [
+                {
+                  "ref": [
+                    "id"
+                  ]
+                },
+                {
+                  "ref": [
+                    "name"
+                  ]
+                }
+              ]
+            },
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "name": {
+                "type": "cds.String"
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      }
+    }
+  ]
+}

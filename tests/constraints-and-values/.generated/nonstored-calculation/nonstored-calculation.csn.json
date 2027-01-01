@@ -1,0 +1,72 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "amount": {
+          "type": "cds.Integer"
+        },
+        "doubled": {
+          "type": "cds.Integer",
+          "@Core.Computed": true,
+          "value": {
+            "xpr": [
+              {
+                "ref": [
+                  "amount"
+                ]
+              },
+              "*",
+              {
+                "val": 2
+              }
+            ]
+          }
+        }
+      },
+      "doc": "Compare omission from the base table and expansion in the projection."
+    },
+    "P": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "doubled"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "doubled": {
+          "type": "cds.Integer",
+          "@Core.Computed": true,
+          "$calc": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

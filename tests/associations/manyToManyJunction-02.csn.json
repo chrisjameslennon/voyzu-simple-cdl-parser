@@ -1,0 +1,64 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Collections": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "ProductCollections": {
+      "kind": "entity",
+      "elements": {
+        "product": {
+          "@assert.integrity": true,
+          "key": true,
+          "type": "cds.Association",
+          "target": "Products",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "collection": {
+          "@assert.integrity": true,
+          "key": true,
+          "type": "cds.Association",
+          "target": "Collections",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

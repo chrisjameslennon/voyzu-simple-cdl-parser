@@ -1,0 +1,40 @@
+{
+  "definitions": {
+    "Status": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 8,
+      "enum": {
+        "open": {
+          "val": "O"
+        },
+        "closed": {
+          "val": "C"
+        }
+      },
+      "doc": "Compare resolution of an enum default to an explicit underlying value."
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "status": {
+          "length": 8,
+          "type": "Status",
+          "default": {
+            "#": "open",
+            "val": "O"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

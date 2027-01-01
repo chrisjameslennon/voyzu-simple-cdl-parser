@@ -1,0 +1,29 @@
+{
+  "definitions": {
+    "Code": {
+      "kind": "type",
+      "@assert.format": "^[A-Z0-9-]+$",
+      "type": "cds.String",
+      "length": 45
+    },
+    "Customer": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "@assert.format": "^[A-Z0-9-]+$",
+          "type": "Code",
+          "length": 45
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

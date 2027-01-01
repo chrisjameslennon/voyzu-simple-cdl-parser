@@ -1,0 +1,311 @@
+{
+  "definitions": {
+    "Countries": {
+      "kind": "entity",
+      "elements": {
+        "code": {
+          "type": "cds.String",
+          "length": 3,
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Address": {
+      "kind": "aspect",
+      "elements": {
+        "addressNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        },
+        "country": {
+          "type": "cds.Association",
+          "target": "Countries",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "code"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Customers": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "addresses": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "Address",
+          "target": "Customers.addresses",
+          "on": [
+            {
+              "ref": [
+                "addresses",
+                "customers"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "PriceLists": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "PriceListItems": {
+      "kind": "entity",
+      "elements": {
+        "product": {
+          "type": "cds.Association",
+          "target": "Products",
+          "@assert.integrity": "DB",
+          "key": true,
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "priceList": {
+          "type": "cds.Association",
+          "target": "PriceLists",
+          "@assert.integrity": "DB",
+          "key": true,
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "SalesOrderLine": {
+      "kind": "aspect",
+      "elements": {
+        "lineNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "product": {
+          "type": "cds.Association",
+          "target": "Products",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        },
+        "unitPrice": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "SalesOrders": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "customer": {
+          "type": "cds.Association",
+          "target": "Customers",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "lines": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "SalesOrderLine",
+          "target": "SalesOrders.lines",
+          "on": [
+            {
+              "ref": [
+                "lines",
+                "salesorders"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Customers.addresses": {
+      "kind": "entity",
+      "includes": [
+        "Address"
+      ],
+      "elements": {
+        "customers": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "Customers",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "addressNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        },
+        "country": {
+          "type": "cds.Association",
+          "target": "Countries",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "code"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SalesOrders.lines": {
+      "kind": "entity",
+      "includes": [
+        "SalesOrderLine"
+      ],
+      "elements": {
+        "salesorders": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "SalesOrders",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "lineNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "product": {
+          "type": "cds.Association",
+          "target": "Products",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        },
+        "unitPrice": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

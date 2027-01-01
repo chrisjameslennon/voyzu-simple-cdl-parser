@@ -1,0 +1,63 @@
+{
+  "definitions": {
+    "P": {
+      "kind": "entity",
+      "doc": "Compare ordering of tables, views and FK statements, with database integrity explicitly enabled.",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "t": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "T": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

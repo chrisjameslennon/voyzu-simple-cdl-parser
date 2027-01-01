@@ -1,0 +1,65 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    },
+    "P1": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    },
+    "P2": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "P1"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      },
+      "doc": "Compare view statement ordering when a dependent view is declared before its source view."
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

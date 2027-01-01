@@ -1,0 +1,31 @@
+{
+  "definitions": {
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "NamedShape": {
+      "kind": "type",
+      "includes": [
+        "Named"
+      ],
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        },
+        "code": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

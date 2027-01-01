@@ -1,0 +1,4 @@
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  PRIMARY KEY("id")
+);

@@ -1,0 +1,19 @@
+{
+  "definitions": {
+    "Order": {
+      "kind": "entity",
+      "doc": "Compare SQL quoting of a reserved table and column name.",
+      "elements": {
+        "select": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

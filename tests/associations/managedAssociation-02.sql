@@ -1,0 +1,18 @@
+CREATE TABLE Suppliers (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE PurchaseOrders (
+  ID INTEGER NOT NULL,
+  orderDate DATE,
+  supplier_ID INTEGER,
+  PRIMARY KEY(ID)
+);
+
+ALTER TABLE PurchaseOrders
+ADD CONSTRAINT c__PurchaseOrders_supplier
+FOREIGN KEY(supplier_ID)
+REFERENCES Suppliers(ID)
+DEFERRABLE INITIALLY DEFERRED;

@@ -1,0 +1,8 @@
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  "text" VARCHAR(255) DEFAULT 'it''s',
+  "active" BOOLEAN DEFAULT TRUE,
+  "amount" FLOAT8 DEFAULT 1.2E3,
+  "empty" VARCHAR(255) DEFAULT NULL,
+  PRIMARY KEY("id")
+);

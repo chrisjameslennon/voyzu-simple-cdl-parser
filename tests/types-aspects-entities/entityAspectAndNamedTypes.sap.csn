@@ -1,0 +1,48 @@
+{
+  "definitions": {
+    "Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "Name": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 120
+    },
+    "Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "type": "Code",
+          "length": 45
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Coded"
+      ],
+      "elements": {
+        "code": {
+          "type": "Code",
+          "length": 45
+        },
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "Name",
+          "length": 120
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

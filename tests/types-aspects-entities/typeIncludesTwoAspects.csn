@@ -1,0 +1,43 @@
+{
+  "definitions": {
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "NamedCodedShape": {
+      "kind": "type",
+      "includes": [
+        "Named",
+        "Coded"
+      ],
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        },
+        "code": {
+          "type": "cds.String"
+        },
+        "active": {
+          "type": "cds.Boolean"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

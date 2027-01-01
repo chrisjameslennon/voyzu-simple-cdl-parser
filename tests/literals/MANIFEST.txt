@@ -1,0 +1,18 @@
+POSITIVE WITH EXPECTED CSN
+literalTrue.cds -> literalTrue.csn.jsonc
+literalFalse.cds -> literalFalse.csn.jsonc
+literalNull.cds -> literalNull.csn.jsonc
+literalInteger.cds -> literalInteger.csn.jsonc
+literalDecimal.cds -> literalDecimal.csn.jsonc
+literalExponentInteger.cds -> literalExponentInteger.csn.jsonc
+literalExponentSmall.cds -> literalExponentSmall.csn.jsonc
+literalString.cds -> literalString.csn.jsonc
+literalEscapedString.cds -> literalEscapedString.csn.jsonc
+
+POSITIVE PARSER-ONLY (NO VERIFIED CSN)
+literalArray.cds
+literalRecord.cds
+
+NEGATIVE
+literalArrayWillError.cds -> literalArrayWillError.expected-error.txt
+literalRecordWillFail.cds -> literalRecordWillFail.expected-error.txt

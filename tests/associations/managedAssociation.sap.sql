@@ -1,0 +1,12 @@
+CREATE TABLE Customers (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE SalesOrders (
+  ID INTEGER NOT NULL,
+  orderDate DATE,
+  customer_ID INTEGER,
+  PRIMARY KEY(ID)
+);

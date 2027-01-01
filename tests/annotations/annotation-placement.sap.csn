@@ -1,0 +1,22 @@
+{
+  "definitions": {
+    "Foo": {
+      "kind": "entity",
+      "@test.before": "entity",
+      "@test.inner": "entity",
+      "elements": {
+        "name": {
+          "@test.before": "element",
+          "@test.inner": "element",
+          "@test.after": "element",
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

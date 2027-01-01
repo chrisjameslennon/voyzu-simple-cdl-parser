@@ -1,0 +1,14 @@
+CREATE TABLE T (
+  id INTEGER NOT NULL,
+  PRIMARY KEY(id)
+);
+
+CREATE TABLE E (
+  b INTEGER,
+  id INTEGER NOT NULL,
+  s_z INTEGER,
+  s_a INTEGER,
+  t_id INTEGER,
+  a INTEGER,
+  PRIMARY KEY(id)
+);

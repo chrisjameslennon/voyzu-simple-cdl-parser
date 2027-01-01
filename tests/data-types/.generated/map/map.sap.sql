@@ -1,0 +1,5 @@
+CREATE TABLE E (
+  id INTEGER NOT NULL,
+  value JSONB,
+  PRIMARY KEY(id)
+);

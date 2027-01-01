@@ -1,0 +1,65 @@
+{
+  "definitions": {
+    "P2": {
+      "kind": "entity",
+      "doc": "Compare view statement ordering when a dependent view is declared before its source view.",
+      "projection": {
+        "from": {
+          "ref": [
+            "P1"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "P1": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

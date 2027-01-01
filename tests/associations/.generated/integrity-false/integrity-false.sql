@@ -1,0 +1,10 @@
+CREATE TABLE "T" (
+  "id" INTEGER NOT NULL,
+  PRIMARY KEY("id")
+);
+
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  "t_id" INTEGER,
+  PRIMARY KEY("id")
+);

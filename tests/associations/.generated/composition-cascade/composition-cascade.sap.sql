@@ -1,0 +1,10 @@
+CREATE TABLE E (
+  id INTEGER NOT NULL,
+  PRIMARY KEY(id)
+);
+
+CREATE TABLE E_children (
+  up__id INTEGER NOT NULL,
+  n INTEGER NOT NULL,
+  PRIMARY KEY(up__id, n)
+);

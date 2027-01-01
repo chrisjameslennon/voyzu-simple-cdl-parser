@@ -1,0 +1,5 @@
+CREATE TABLE E (
+  id INTEGER NOT NULL,
+  value TIMESTAMP,
+  PRIMARY KEY(id)
+);

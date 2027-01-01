@@ -1,0 +1,601 @@
+{
+  "sapVersion": "7.1.1",
+  "cases": [
+    {
+      "name": "structured-key",
+      "text": "entity T { key id: { country: String(2); code: Integer; }; } entity E { key id: Integer; t: Association to T; }",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "elements": {
+                  "country": {
+                    "type": "cds.String",
+                    "length": 2
+                  },
+                  "code": {
+                    "type": "cds.Integer"
+                  }
+                }
+              }
+            }
+          },
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "t": {
+                "type": "cds.Association",
+                "target": "T",
+                "keys": [
+                  {
+                    "ref": [
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE T (\n  id_country VARCHAR(2) NOT NULL,\n  id_code INTEGER NOT NULL,\n  PRIMARY KEY(id_country, id_code)\n);",
+        "CREATE TABLE E (\n  id INTEGER NOT NULL,\n  t_id_country VARCHAR(2),\n  t_id_code INTEGER,\n  PRIMARY KEY(id)\n);"
+      ]
+    },
+    {
+      "name": "constraint-composite",
+      "text": "entity T { key a: Integer; key b: String(4); } entity E { key id: Integer; @assert.integrity: 'DB' t: Association to T; }",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "elements": {
+              "a": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "b": {
+                "key": true,
+                "type": "cds.String",
+                "length": 4
+              }
+            }
+          },
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "t": {
+                "@assert.integrity": "DB",
+                "type": "cds.Association",
+                "target": "T",
+                "keys": [
+                  {
+                    "ref": [
+                      "a"
+                    ]
+                  },
+                  {
+                    "ref": [
+                      "b"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE T (\n  a INTEGER NOT NULL,\n  b VARCHAR(4) NOT NULL,\n  PRIMARY KEY(a, b)\n);",
+        "CREATE TABLE E (\n  id INTEGER NOT NULL,\n  t_a INTEGER,\n  t_b VARCHAR(4),\n  PRIMARY KEY(id)\n);",
+        "ALTER TABLE E\nADD CONSTRAINT c__E_t\nFOREIGN KEY(t_a, t_b)\nREFERENCES T(a, b)\nDEFERRABLE INITIALLY DEFERRED;"
+      ]
+    },
+    {
+      "name": "constraint-database-option",
+      "text": "entity T { key id: Integer; } entity E { key id: Integer; @assert.integrity: true t: Association to T; }",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              }
+            }
+          },
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "t": {
+                "@assert.integrity": true,
+                "type": "cds.Association",
+                "target": "T",
+                "keys": [
+                  {
+                    "ref": [
+                      "id"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {
+        "integrity": "database"
+      },
+      "expected": [
+        "CREATE TABLE T (\n  id INTEGER NOT NULL,\n  PRIMARY KEY(id)\n);",
+        "CREATE TABLE E (\n  id INTEGER NOT NULL,\n  t_id INTEGER,\n  PRIMARY KEY(id)\n);",
+        "ALTER TABLE E\nADD CONSTRAINT c__E_t\nFOREIGN KEY(t_id)\nREFERENCES T(id)\nDEFERRABLE INITIALLY DEFERRED;"
+      ]
+    },
+    {
+      "name": "composition-constraint",
+      "text": "aspect Line { key n: Integer; } entity E { key id: Integer; lines: Composition of many Line; }",
+      "csn": {
+        "definitions": {
+          "Line": {
+            "kind": "aspect",
+            "elements": {
+              "n": {
+                "key": true,
+                "type": "cds.Integer"
+              }
+            }
+          },
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "lines": {
+                "type": "cds.Composition",
+                "cardinality": {
+                  "max": "*"
+                },
+                "targetAspect": "Line",
+                "target": "E.lines",
+                "on": [
+                  {
+                    "ref": [
+                      "lines",
+                      "up_"
+                    ]
+                  },
+                  "=",
+                  {
+                    "ref": [
+                      "$self"
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "E.lines": {
+            "kind": "entity",
+            "includes": [
+              "Line"
+            ],
+            "elements": {
+              "up_": {
+                "key": true,
+                "type": "cds.Association",
+                "cardinality": {
+                  "min": 1,
+                  "max": 1
+                },
+                "target": "E",
+                "keys": [
+                  {
+                    "ref": [
+                      "id"
+                    ]
+                  }
+                ],
+                "notNull": true
+              },
+              "n": {
+                "key": true,
+                "type": "cds.Integer"
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {
+        "integrity": "database"
+      },
+      "expected": [
+        "CREATE TABLE E (\n  id INTEGER NOT NULL,\n  PRIMARY KEY(id)\n);",
+        "CREATE TABLE E_lines (\n  up__id INTEGER NOT NULL,\n  n INTEGER NOT NULL,\n  PRIMARY KEY(up__id, n)\n);",
+        "ALTER TABLE E_lines\nADD CONSTRAINT c__E_lines_up_\nFOREIGN KEY(up__id)\nREFERENCES E(id)\nON DELETE CASCADE\nDEFERRABLE INITIALLY DEFERRED;"
+      ]
+    },
+    {
+      "name": "unique",
+      "text": "@assert.unique.code: [code] entity T { key id: Integer; code: String(20); }",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "@assert.unique.code": [
+              {
+                "=": "code"
+              }
+            ],
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "code": {
+                "type": "cds.String",
+                "length": 20
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE T (\n  id INTEGER NOT NULL,\n  code VARCHAR(20),\n  PRIMARY KEY(id),\n  CONSTRAINT T_code UNIQUE (code)\n);"
+      ]
+    },
+    {
+      "name": "nonstored-calculation",
+      "text": "entity T { key id: Integer; amount: Integer; doubled: Integer = amount * 2; } entity P as projection on T { id, doubled };",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "amount": {
+                "type": "cds.Integer"
+              },
+              "doubled": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "xpr": [
+                    {
+                      "ref": [
+                        "amount"
+                      ]
+                    },
+                    "*",
+                    {
+                      "val": 2
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "P": {
+            "kind": "entity",
+            "projection": {
+              "from": {
+                "ref": [
+                  "T"
+                ]
+              },
+              "columns": [
+                {
+                  "ref": [
+                    "id"
+                  ]
+                },
+                {
+                  "ref": [
+                    "doubled"
+                  ]
+                }
+              ]
+            },
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "doubled": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "$calc": true
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE T (\n  id INTEGER NOT NULL,\n  amount INTEGER,\n  PRIMARY KEY(id)\n);",
+        "CREATE VIEW P AS SELECT\n  T_0.id,\n  T_0.amount * 2 AS doubled\nFROM T AS T_0;"
+      ]
+    },
+    {
+      "name": "navigation-calculation",
+      "text": "entity T { key id: Integer; amount: Integer; } entity E { key id: Integer; t: Association to T; amount: Integer = t.amount + 1; } entity P as projection on E { id, amount };",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "amount": {
+                "type": "cds.Integer"
+              }
+            }
+          },
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "t": {
+                "type": "cds.Association",
+                "target": "T",
+                "keys": [
+                  {
+                    "ref": [
+                      "id"
+                    ]
+                  }
+                ]
+              },
+              "amount": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "xpr": [
+                    {
+                      "ref": [
+                        "t",
+                        "amount"
+                      ]
+                    },
+                    "+",
+                    {
+                      "val": 1
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          "P": {
+            "kind": "entity",
+            "projection": {
+              "from": {
+                "ref": [
+                  "E"
+                ]
+              },
+              "columns": [
+                {
+                  "ref": [
+                    "id"
+                  ]
+                },
+                {
+                  "ref": [
+                    "amount"
+                  ]
+                }
+              ]
+            },
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "amount": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "$calc": true
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE T (\n  id INTEGER NOT NULL,\n  amount INTEGER,\n  PRIMARY KEY(id)\n);",
+        "CREATE TABLE E (\n  id INTEGER NOT NULL,\n  t_id INTEGER,\n  PRIMARY KEY(id)\n);",
+        "CREATE VIEW P AS SELECT\n  E_0.id,\n  t_1.amount + 1 AS amount\nFROM (E AS E_0 LEFT JOIN T AS t_1 ON E_0.t_id = t_1.id);"
+      ]
+    },
+    {
+      "name": "quoted-names",
+      "text": "entity ![Order Details] { key ![select]: Integer; ![Mixed Name]: String; }",
+      "csn": {
+        "definitions": {
+          "Order Details": {
+            "kind": "entity",
+            "elements": {
+              "select": {
+                "key": true,
+                "type": "cds.Integer"
+              },
+              "Mixed Name": {
+                "type": "cds.String"
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE \"order details\" (\n  \"select\" INTEGER NOT NULL,\n  \"mixed name\" VARCHAR(255),\n  PRIMARY KEY(\"select\")\n);"
+      ]
+    },
+    {
+      "name": "unary",
+      "text": "entity E { a: Integer; b: Integer = -a stored; }",
+      "csn": {
+        "definitions": {
+          "E": {
+            "kind": "entity",
+            "elements": {
+              "a": {
+                "type": "cds.Integer"
+              },
+              "b": {
+                "@Core.Computed": true,
+                "type": "cds.Integer",
+                "value": {
+                  "stored": true,
+                  "xpr": [
+                    "-",
+                    {
+                      "ref": [
+                        "a"
+                      ]
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE E (\n  a INTEGER,\n  b INTEGER GENERATED ALWAYS AS (- a) STORED\n);"
+      ]
+    },
+    {
+      "name": "scalar-types",
+      "text": "entity T { key id: UUID; big: Integer64; byte: UInt8; f: DecimalFloat; bin: Binary(10); large: LargeBinary; t: Time; dt: DateTime; text: LargeString; amount: Decimal(10); }",
+      "csn": {
+        "definitions": {
+          "T": {
+            "kind": "entity",
+            "elements": {
+              "id": {
+                "key": true,
+                "type": "cds.UUID"
+              },
+              "big": {
+                "type": "cds.Integer64"
+              },
+              "byte": {
+                "type": "cds.UInt8"
+              },
+              "f": {
+                "type": "cds.DecimalFloat"
+              },
+              "bin": {
+                "type": "cds.Binary",
+                "length": 10
+              },
+              "large": {
+                "type": "cds.LargeBinary"
+              },
+              "t": {
+                "type": "cds.Time"
+              },
+              "dt": {
+                "type": "cds.DateTime"
+              },
+              "text": {
+                "type": "cds.LargeString"
+              },
+              "amount": {
+                "type": "cds.Decimal",
+                "precision": 10
+              }
+            }
+          }
+        },
+        "meta": {
+          "creator": "CDS Compiler v7.1.1",
+          "compilerCsnFlavor": "inferred"
+        },
+        "$version": "2.0"
+      },
+      "options": {},
+      "expected": [
+        "CREATE TABLE T (\n  id VARCHAR(36) NOT NULL,\n  big BIGINT,\n  byte SMALLINT,\n  f DECIMAL,\n  bin BYTEA,\n  large BYTEA,\n  t TIME,\n  dt TIMESTAMP,\n  text TEXT,\n  amount DECIMAL(10),\n  PRIMARY KEY(id)\n);"
+      ]
+    }
+  ]
+}

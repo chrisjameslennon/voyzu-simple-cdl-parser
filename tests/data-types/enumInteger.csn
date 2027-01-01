@@ -1,0 +1,24 @@
+{
+  "definitions": {
+    "Priority": {
+      "kind": "type",
+      "type": "cds.Integer",
+      "enum": {
+        "low": {
+          "val": -1
+        },
+        "normal": {
+          "val": 0
+        },
+        "high": {
+          "val": 1
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

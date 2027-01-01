@@ -1,0 +1,21 @@
+{
+  "definitions": {
+    "Customer": {
+      "kind": "entity",
+      "@voyzu.simplecdl": true,
+      "@test.ui.label": "Customer",
+      "@test.ui.order": 10,
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

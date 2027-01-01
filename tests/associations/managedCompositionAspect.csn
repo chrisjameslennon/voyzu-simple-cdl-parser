@@ -1,0 +1,130 @@
+{
+  "definitions": {
+    "Countries": {
+      "kind": "entity",
+      "elements": {
+        "code": {
+          "type": "cds.String",
+          "length": 3,
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Address": {
+      "kind": "aspect",
+      "elements": {
+        "addressNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        },
+        "country": {
+          "type": "cds.Association",
+          "target": "Countries",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "code"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Customers": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "addresses": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "Address",
+          "target": "Customers.addresses",
+          "on": [
+            {
+              "ref": [
+                "addresses",
+                "customers"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "Customers.addresses": {
+      "kind": "entity",
+      "includes": [
+        "Address"
+      ],
+      "elements": {
+        "customers": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "Customers",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "addressNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        },
+        "country": {
+          "type": "cds.Association",
+          "target": "Countries",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "code"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

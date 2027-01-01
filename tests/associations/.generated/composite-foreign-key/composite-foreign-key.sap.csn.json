@@ -1,0 +1,50 @@
+{
+  "definitions": {
+    "T": {
+      "kind": "entity",
+      "doc": "Compare order, names and types of flattened columns and FK target columns.",
+      "elements": {
+        "a": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "b": {
+          "key": true,
+          "type": "cds.String",
+          "length": 2
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "t": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "a"
+              ]
+            },
+            {
+              "ref": [
+                "b"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

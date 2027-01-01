@@ -1,0 +1,31 @@
+{
+  "definitions": {
+    "Customer": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "address": {
+          "elements": {
+            "street": {
+              "type": "cds.String",
+              "@mandatory": true
+            },
+            "postcode": {
+              "type": "cds.String",
+              "length": 4,
+              "@assert.format": "^[0-9]{4}$"
+            }
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

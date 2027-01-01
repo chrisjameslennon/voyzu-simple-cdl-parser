@@ -1,0 +1,16 @@
+CREATE TABLE Authors (
+  id INTEGER NOT NULL,
+  PRIMARY KEY(id)
+);
+
+CREATE TABLE Books (
+  id INTEGER NOT NULL,
+  author_id INTEGER,
+  PRIMARY KEY(id)
+);
+
+ALTER TABLE Books
+ADD CONSTRAINT c__Books_author
+FOREIGN KEY(author_id)
+REFERENCES Authors(id)
+DEFERRABLE INITIALLY DEFERRED;

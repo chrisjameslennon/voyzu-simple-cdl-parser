@@ -1,0 +1,3 @@
+CREATE TABLE Foo (
+  name VARCHAR(255)
+);

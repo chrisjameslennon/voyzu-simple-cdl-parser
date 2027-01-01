@@ -1,0 +1,34 @@
+{
+  "definitions": {
+    "CommentSource": {
+      "kind": "entity",
+      "elements": {
+        "name": {
+          "type": "cds.String",
+          "doc": "Documentation attached to CommentSource.name."
+        }
+      },
+      "doc": "Documentation attached to CommentSource."
+    },
+    "CommentProjection": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "CommentSource"
+          ]
+        }
+      },
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

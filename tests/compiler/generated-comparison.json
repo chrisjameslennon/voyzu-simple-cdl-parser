@@ -1,0 +1,2547 @@
+{
+  "sapVersion": "7.1.1",
+  "docComments": true,
+  "ignoredMetadata": [
+    "meta.creator"
+  ],
+  "summary": {
+    "sources": 146,
+    "sapSucceeded": 144,
+    "simplecdlSucceeded": 142,
+    "pairsCompared": 142,
+    "matchingExceptCreator": 142,
+    "mismatchedPairs": 0
+  },
+  "results": [
+    {
+      "file": "tests/annotations/annotation-dotted-names.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-dotted-names.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-dotted-names.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-flag.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-flag.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-flag.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-placement.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-placement.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-placement.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-propagation-aspect.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-aspect.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-aspect.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-propagation-derived-type.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-derived-type.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-derived-type.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-propagation-override.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-override.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-override.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-propagation-projection.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-projection.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-projection.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-propagation-type.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-type.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-propagation-type.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-targets.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-targets.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-targets.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/annotations/annotation-values.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/annotations/annotation-values.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/annotations/annotation-values.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/composition-02.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/composition-02.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/composition-02.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/composition.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/composition.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/composition.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedAssociation-02.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-02.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-02.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedAssociation-03.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-03.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-03.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedAssociation-04.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-04.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-04.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedAssociation-05.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-05.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation-05.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedAssociation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedAssociation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedAssociationMultiple.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedAssociationMultiple.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedAssociationMultiple.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedCompositionAspect-02.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionAspect-02.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionAspect-02.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedCompositionAspect.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionAspect.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionAspect.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedCompositionInline.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionInline.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionInline.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/managedCompositionNested.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionNested.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/managedCompositionNested.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/manyToManyJunction-02.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/manyToManyJunction-02.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/manyToManyJunction-02.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/manyToManyJunction-03.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/manyToManyJunction-03.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/manyToManyJunction-03.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/manyToManyJunction.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/manyToManyJunction.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/manyToManyJunction.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/associations/mixedRelationships.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/associations/mixedRelationships.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/associations/mixedRelationships.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/comments/sap-cdl-comment-fixtures/commentBlock.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/commentBlock.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/commentBlock.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/comments/sap-cdl-comment-fixtures/commentDoc.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/commentDoc.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/commentDoc.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/comments/sap-cdl-comment-fixtures/commentLine.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/commentLine.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/comments/sap-cdl-comment-fixtures/commentLine.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionArithmetic.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionArithmetic.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionArithmetic.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionCase.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionCase.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionCase.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionComparison.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionComparison.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionComparison.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionLiterals.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionLiterals.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionLiterals.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionNullAndString.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionNullAndString.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionNullAndString.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionRangeAndLogical.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionRangeAndLogical.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionRangeAndLogical.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/expressions/expressionTernary.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/expressions/expressionTernary.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/expressions/expressionTernary.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/imports/importAspectIntoEntity.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/imports/importAspectIntoEntity.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/imports/importAspectIntoEntity.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/imports/importCalculatedEntity.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/imports/importCalculatedEntity.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/imports/importCalculatedEntity.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/imports/importLiteralAndDocumentedTypes.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/imports/importLiteralAndDocumentedTypes.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/imports/importLiteralAndDocumentedTypes.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/imports/importNamespaceAlias.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/imports/importNamespaceAlias.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/imports/importNamespaceAlias.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/imports/importNamespacedAspectsAndValidation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/imports/importNamespacedAspectsAndValidation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/imports/importNamespacedAspectsAndValidation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/imports/importProjectionParameters.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/imports/importProjectionParameters.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "code": "unsupported-service-entity",
+            "severity": "error",
+            "message": "Simple CDL does not support entity exposure in services",
+            "span": {
+              "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/imports/importProjectionParameters.cds",
+              "offset": 304,
+              "line": 6,
+              "column": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "file": "tests/literals/literalArray.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalArray.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalArray.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalArrayWillError.cds",
+      "sap": {
+        "status": "failed",
+        "diagnostics": [
+          "tests\\literals\\literalArrayWillError.cds:8:64-65: Error[syntax-unexpected-token]: Mismatched ‘[’, expecting ‹Value›, ‘(’, ‘case’, ‘exists’, ‘not’",
+          "tests\\literals\\literalArrayWillError.cds:8:67-68: Error[syntax-unexpected-token]: Mismatched ‘,’, expecting ‹Comparison›, ‹Operator›, ‘;’, ‘?’, ‘@’, ‘and’, ‘between’, ‘in’, ‘is’, ‘like’, ‘not’, ‘null’, ‘or’, ‹EOF›",
+          "tests\\literals\\literalArrayWillError.cds:8:66-67: Error[type-unexpected-default-array]: Unexpected ‘default’ for an array (in type:“literalArrayWillError”)"
+        ]
+      },
+      "simplecdl": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "code": "syntax-error",
+            "severity": "error",
+            "message": "Expecting token of type --> Atom <-- but found --> '[' <--",
+            "span": {
+              "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/literals/literalArrayWillError.cds",
+              "offset": 410,
+              "line": 8,
+              "column": 64
+            }
+          }
+        ]
+      }
+    },
+    {
+      "file": "tests/literals/literalDecimal.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalDecimal.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalDecimal.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalEscapedString.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalEscapedString.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalEscapedString.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalExponentInteger.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalExponentInteger.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalExponentInteger.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalExponentSmall.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalExponentSmall.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalExponentSmall.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalFalse.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalFalse.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalFalse.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalInteger.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalInteger.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalInteger.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalNull.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalNull.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalNull.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalRecord.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalRecord.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalRecord.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalRecordWillFail.cds",
+      "sap": {
+        "status": "failed",
+        "diagnostics": [
+          "tests\\literals\\literalRecordWillFail.cds:13:65-66: Error[syntax-unexpected-token]: Mismatched ‘{’, expecting ‹Value›, ‘(’, ‘case’, ‘exists’, ‘not’",
+          "tests\\literals\\literalRecordWillFail.cds:13:70-71: Error[syntax-unexpected-token]: Mismatched ‘:’, expecting ‹Comparison›, ‹Operator›, ‘.’, ‘;’, ‘(’, ‘[’, ‘?’, ‘@’, ‘and’, ‘between’, ‘in’, ‘is’, ‘like’, ‘not’, ‘null’, ‘or’, ‘over’, ‹EOF›",
+          "tests\\literals\\literalRecordWillFail.cds:13:67-70: Error[ref-expecting-const]: A constant expression or variable is expected here (in type:“literalRecordWillFail”)"
+        ]
+      },
+      "simplecdl": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "code": "syntax-error",
+            "severity": "error",
+            "message": "Expecting token of type --> Atom <-- but found --> '{' <--",
+            "span": {
+              "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/literals/literalRecordWillFail.cds",
+              "offset": 464,
+              "line": 13,
+              "column": 65
+            }
+          }
+        ]
+      }
+    },
+    {
+      "file": "tests/literals/literalString.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalString.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalString.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/literals/literalTrue.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/literals/literalTrue.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/literals/literalTrue.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/projections/project-everything-excluding.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/projections/project-everything-excluding.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/projections/project-everything-excluding.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/projections/project-everything-explicit-star.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/projections/project-everything-explicit-star.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/projections/project-everything-explicit-star.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/projections/project-everything-implicit.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/projections/project-everything-implicit.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/projections/project-everything-implicit.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/projections/project-named-elements.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/projections/project-named-elements.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/projections/project-named-elements.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/services/projectionParameters.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/services/projectionParameters.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/services/projectionParameters.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/services/serviceActions.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/services/serviceActions.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/services/serviceActions.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/services/serviceDefinition.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/services/serviceDefinition.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/services/serviceDefinition.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/services/serviceEvents.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/services/serviceEvents.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/services/serviceEvents.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/services/serviceFunctions.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/services/serviceFunctions.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/services/serviceFunctions.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/services/serviceMixed.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/services/serviceMixed.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/services/serviceMixed.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/aspectBasic.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectBasic.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectBasic.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/aspectIncludesAspect.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectIncludesAspect.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectIncludesAspect.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/aspectIncludesType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectIncludesType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectIncludesType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/aspectUsesArrayType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectUsesArrayType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectUsesArrayType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/aspectUsesNamedType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectUsesNamedType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectUsesNamedType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/aspectUsesStructuredType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectUsesStructuredType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/aspectUsesStructuredType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/constraintNotNull.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/constraintNotNull.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/constraintNotNull.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/defaultElement.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/defaultElement.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/defaultElement.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/defaultType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/defaultType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/defaultType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityAspectAndNamedTypes.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityAspectAndNamedTypes.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityAspectAndNamedTypes.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityAspectArrayEnumDefault.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityAspectArrayEnumDefault.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityAspectArrayEnumDefault.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.sap.csn",
+        "diagnostics": [
+          "tests\\types-aspects-entities\\entityAspectArrayEnumDefaultWillWarn.cds:16:28-32: Warning[ref-undefined-enum]: Enum symbol “junk” is not defined in “Status” (in entity:“Customer”/element:“status”)"
+        ]
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.csn",
+        "diagnostics": [
+          {
+            "code": "enum-undefined",
+            "severity": "warning",
+            "message": "Unknown enum symbol junk",
+            "span": {
+              "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds",
+              "offset": 229,
+              "line": 16,
+              "column": 3
+            }
+          }
+        ]
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityBasic.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityBasic.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityBasic.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityDeepMixedModel.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityDeepMixedModel.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityDeepMixedModel.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityIncludesAspectColon.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesAspectColon.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesAspectColon.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityIncludesAspectExtend.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesAspectExtend.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesAspectExtend.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityIncludesCompositeAspect.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesCompositeAspect.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesCompositeAspect.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityIncludesStructuredType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesStructuredType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesStructuredType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityIncludesTwoAspects.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesTwoAspects.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityIncludesTwoAspects.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityInlineStructuredType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityInlineStructuredType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityInlineStructuredType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityKey.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityKey.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityKey.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityMultipleKeys.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityMultipleKeys.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityMultipleKeys.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityUsesArrayType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesArrayType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesArrayType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityUsesEnumType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesEnumType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesEnumType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityUsesNamedType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesNamedType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesNamedType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/entityUsesStructuredType.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesStructuredType.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/entityUsesStructuredType.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/enumDefault.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumDefault.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumDefault.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/enumInteger.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumInteger.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumInteger.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/enumString.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumString.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumString.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/enumStringExplicit.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumStringExplicit.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/enumStringExplicit.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/inlineEnum.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/inlineEnum.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/inlineEnum.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/namespace-aspect-mixed.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/namespace-aspect-mixed.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/namespace-aspect-mixed.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/namespace-basic.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/namespace-basic.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/namespace-basic.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/structuredTypeNested.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/structuredTypeNested.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/structuredTypeNested.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeArrayNamed.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeArrayNamed.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeArrayNamed.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeArrayScalar.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeArrayScalar.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeArrayScalar.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeArrayStructured.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeArrayStructured.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeArrayStructured.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeDerived.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeDerived.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeDerived.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeIncludesAspect.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeIncludesAspect.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeIncludesAspect.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeIncludesTwoAspects.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeIncludesTwoAspects.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeIncludesTwoAspects.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeOfSameEntityElement.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeOfSameEntityElement.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeOfSameEntityElement.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeReferenceElement.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeReferenceElement.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeReferenceElement.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeScalar.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeScalar.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeScalar.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/types-aspects-entities/typeStructured.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeStructured.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/types-aspects-entities/typeStructured.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-action-parameters.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-action-parameters.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-action-parameters.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-action-structured-parameter.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-action-structured-parameter.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-action-structured-parameter.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-aspect-propagation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-aspect-propagation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-aspect-propagation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-aspect-type-combination.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-aspect-type-combination.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-aspect-type-combination.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-collection-element-type.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-collection-element-type.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-collection-element-type.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-collection-mandatory.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-collection-mandatory.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-collection-mandatory.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-enum.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-enum.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-enum.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-format-email.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-format-email.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-format-email.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-format-message.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-format-message.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-format-message.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-format.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-format.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-format.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-function-parameters.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-function-parameters.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-function-parameters.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-inline-enum.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-inline-enum.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-inline-enum.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-inline-structured.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-inline-structured.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-inline-structured.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-integrity-disabled.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-integrity-disabled.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-integrity-disabled.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-integrity-enabled.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-integrity-enabled.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-integrity-enabled.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-mandatory-message.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-mandatory-message.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-mandatory-message.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-mandatory.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-mandatory.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-mandatory.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-mixed.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-mixed.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-mixed.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-named-type-format.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-named-type-format.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-named-type-format.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-named-type-range.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-named-type-range.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-named-type-range.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-not-null-vs-mandatory.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-not-null-vs-mandatory.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-not-null-vs-mandatory.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-not-null.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-not-null.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-not-null.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-projection-propagation.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-projection-propagation.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-projection-propagation.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-projection-subset.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-projection-subset.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-projection-subset.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-range-decimal.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-range-decimal.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-range-decimal.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-range-integer.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-range-integer.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-range-integer.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-range-message.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-range-message.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-range-message.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-range-open.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-range-open.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "failed",
+        "diagnostics": [
+          {
+            "code": "unsupported-annotation-expression",
+            "severity": "error",
+            "message": "Simple CDL does not support annotation expressions",
+            "span": {
+              "file": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/validation/validation-range-open.cds",
+              "offset": 95,
+              "line": 6,
+              "column": 19
+            }
+          }
+        ]
+      }
+    },
+    {
+      "file": "tests/validation/validation-readonly-mandatory-combination.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-readonly-mandatory-combination.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-readonly-mandatory-combination.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-readonly.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-readonly.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-readonly.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-structured.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-structured.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-structured.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-target-multiple.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-target-multiple.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-target-multiple.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    },
+    {
+      "file": "tests/validation/validation-target.cds",
+      "sap": {
+        "status": "success",
+        "output": "tests/validation/validation-target.sap.csn",
+        "diagnostics": []
+      },
+      "simplecdl": {
+        "status": "success",
+        "output": "tests/validation/validation-target.csn",
+        "diagnostics": []
+      },
+      "differences": [
+        "$.meta.creator: expected \"CDS Compiler v7.1.1\", received \"Voyzu Simple CDL compiler v0.1.0\""
+      ],
+      "contentDifferences": []
+    }
+  ]
+}

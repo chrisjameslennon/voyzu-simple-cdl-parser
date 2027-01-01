@@ -1,0 +1,62 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "priceBand": {
+          "type": "cds.String",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              "case",
+              "when",
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              ">",
+              {
+                "val": 100
+              },
+              "then",
+              {
+                "val": "HIGH"
+              },
+              "when",
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              ">",
+              {
+                "val": 50
+              },
+              "then",
+              {
+                "val": "MEDIUM"
+              },
+              "else",
+              {
+                "val": "LOW"
+              },
+              "end"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

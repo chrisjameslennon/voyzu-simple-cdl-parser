@@ -1,0 +1,26 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "address": {
+          "elements": {
+            "city": {
+              "type": "cds.String"
+            }
+          }
+        }
+      },
+      "doc": "Compare the flattened column name of a structured element."
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,40 @@
+{
+  "definitions": {
+    "Status": {
+      "kind": "type",
+      "doc": "Compare resolution of an enum default to an explicit underlying value.",
+      "type": "cds.String",
+      "length": 8,
+      "enum": {
+        "open": {
+          "val": "O"
+        },
+        "closed": {
+          "val": "C"
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "status": {
+          "type": "Status",
+          "length": 8,
+          "default": {
+            "#": "open",
+            "val": "O"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

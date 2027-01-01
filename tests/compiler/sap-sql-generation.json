@@ -1,0 +1,1024 @@
+{
+  "sapVersion": "7.1.1",
+  "options": {
+    "sqlDialect": "postgres",
+    "sqlMapping": "plain"
+  },
+  "summary": {
+    "inputs": 144,
+    "generated": 106,
+    "empty": 37,
+    "failed": 1
+  },
+  "results": [
+    {
+      "input": "tests/annotations/annotation-dotted-names.sap.csn",
+      "output": "tests/annotations/annotation-dotted-names.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-flag.sap.csn",
+      "output": "tests/annotations/annotation-flag.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-placement.sap.csn",
+      "output": "tests/annotations/annotation-placement.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-aspect.sap.csn",
+      "output": "tests/annotations/annotation-propagation-aspect.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-derived-type.sap.csn",
+      "output": "tests/annotations/annotation-propagation-derived-type.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-override.sap.csn",
+      "output": "tests/annotations/annotation-propagation-override.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-projection.sap.csn",
+      "output": "tests/annotations/annotation-propagation-projection.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-propagation-type.sap.csn",
+      "output": "tests/annotations/annotation-propagation-type.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-targets.sap.csn",
+      "output": "tests/annotations/annotation-targets.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/annotations/annotation-values.sap.csn",
+      "output": "tests/annotations/annotation-values.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/composition-02.sap.csn",
+      "output": "tests/associations/composition-02.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/composition.sap.csn",
+      "output": "tests/associations/composition.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedAssociation-02.sap.csn",
+      "output": "tests/associations/managedAssociation-02.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedAssociation-03.sap.csn",
+      "output": "tests/associations/managedAssociation-03.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedAssociation-04.sap.csn",
+      "output": "tests/associations/managedAssociation-04.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedAssociation-05.sap.csn",
+      "output": "tests/associations/managedAssociation-05.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedAssociation.sap.csn",
+      "output": "tests/associations/managedAssociation.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedAssociationMultiple.sap.csn",
+      "output": "tests/associations/managedAssociationMultiple.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedCompositionAspect-02.sap.csn",
+      "output": "tests/associations/managedCompositionAspect-02.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedCompositionAspect.sap.csn",
+      "output": "tests/associations/managedCompositionAspect.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedCompositionInline.sap.csn",
+      "output": "tests/associations/managedCompositionInline.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/managedCompositionNested.sap.csn",
+      "output": "tests/associations/managedCompositionNested.sap.sql",
+      "status": "generated",
+      "statements": 4,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/manyToManyJunction-02.sap.csn",
+      "output": "tests/associations/manyToManyJunction-02.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/manyToManyJunction-03.sap.csn",
+      "output": "tests/associations/manyToManyJunction-03.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/manyToManyJunction.sap.csn",
+      "output": "tests/associations/manyToManyJunction.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/associations/mixedRelationships.sap.csn",
+      "output": "tests/associations/mixedRelationships.sap.sql",
+      "status": "generated",
+      "statements": 8,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.sap.csn",
+      "output": "tests/comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.sap.csn",
+      "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.sap.csn",
+      "output": "tests/comments/sap-cdl-comment-fixtures/comment-doc-propagation.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/commentBlock.sap.csn",
+      "output": "tests/comments/sap-cdl-comment-fixtures/commentBlock.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/commentDoc.sap.csn",
+      "output": "tests/comments/sap-cdl-comment-fixtures/commentDoc.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/comments/sap-cdl-comment-fixtures/commentLine.sap.csn",
+      "output": "tests/comments/sap-cdl-comment-fixtures/commentLine.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionArithmetic.sap.csn",
+      "output": "tests/expressions/expressionArithmetic.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionCase.sap.csn",
+      "output": "tests/expressions/expressionCase.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionComparison.sap.csn",
+      "output": "tests/expressions/expressionComparison.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionLiterals.sap.csn",
+      "output": "tests/expressions/expressionLiterals.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionNullAndString.sap.csn",
+      "output": "tests/expressions/expressionNullAndString.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionRangeAndLogical.sap.csn",
+      "output": "tests/expressions/expressionRangeAndLogical.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/expressions/expressionTernary.sap.csn",
+      "output": "tests/expressions/expressionTernary.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/imports/importAspectIntoEntity.sap.csn",
+      "output": "tests/imports/importAspectIntoEntity.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/imports/importCalculatedEntity.sap.csn",
+      "output": "tests/imports/importCalculatedEntity.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/imports/importLiteralAndDocumentedTypes.sap.csn",
+      "output": "tests/imports/importLiteralAndDocumentedTypes.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/imports/importNamespaceAlias.sap.csn",
+      "output": "tests/imports/importNamespaceAlias.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/imports/importNamespacedAspectsAndValidation.sap.csn",
+      "output": "tests/imports/importNamespacedAspectsAndValidation.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/imports/importProjectionParameters.sap.csn",
+      "output": "tests/imports/importProjectionParameters.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalArray.sap.csn",
+      "output": "tests/literals/literalArray.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalDecimal.sap.csn",
+      "output": "tests/literals/literalDecimal.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalEscapedString.sap.csn",
+      "output": "tests/literals/literalEscapedString.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalExponentInteger.sap.csn",
+      "output": "tests/literals/literalExponentInteger.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalExponentSmall.sap.csn",
+      "output": "tests/literals/literalExponentSmall.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalFalse.sap.csn",
+      "output": "tests/literals/literalFalse.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalInteger.sap.csn",
+      "output": "tests/literals/literalInteger.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalNull.sap.csn",
+      "output": "tests/literals/literalNull.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalRecord.sap.csn",
+      "output": "tests/literals/literalRecord.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalString.sap.csn",
+      "output": "tests/literals/literalString.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/literals/literalTrue.sap.csn",
+      "output": "tests/literals/literalTrue.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/projections/project-everything-excluding.sap.csn",
+      "output": "tests/projections/project-everything-excluding.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/projections/project-everything-explicit-star.sap.csn",
+      "output": "tests/projections/project-everything-explicit-star.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/projections/project-everything-implicit.sap.csn",
+      "output": "tests/projections/project-everything-implicit.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/projections/project-named-elements.sap.csn",
+      "output": "tests/projections/project-named-elements.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/services/projectionParameters.sap.csn",
+      "output": "tests/services/projectionParameters.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/services/serviceActions.sap.csn",
+      "output": "tests/services/serviceActions.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/services/serviceDefinition.sap.csn",
+      "output": "tests/services/serviceDefinition.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/services/serviceEvents.sap.csn",
+      "output": "tests/services/serviceEvents.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/services/serviceFunctions.sap.csn",
+      "output": "tests/services/serviceFunctions.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/services/serviceMixed.sap.csn",
+      "output": "tests/services/serviceMixed.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectBasic.sap.csn",
+      "output": "tests/types-aspects-entities/aspectBasic.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectIncludesAspect.sap.csn",
+      "output": "tests/types-aspects-entities/aspectIncludesAspect.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectIncludesType.sap.csn",
+      "output": "tests/types-aspects-entities/aspectIncludesType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectUsesArrayType.sap.csn",
+      "output": "tests/types-aspects-entities/aspectUsesArrayType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectUsesNamedType.sap.csn",
+      "output": "tests/types-aspects-entities/aspectUsesNamedType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/aspectUsesStructuredType.sap.csn",
+      "output": "tests/types-aspects-entities/aspectUsesStructuredType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/constraintNotNull.sap.csn",
+      "output": "tests/types-aspects-entities/constraintNotNull.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/defaultElement.sap.csn",
+      "output": "tests/types-aspects-entities/defaultElement.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/defaultType.sap.csn",
+      "output": "tests/types-aspects-entities/defaultType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityAspectAndNamedTypes.sap.csn",
+      "output": "tests/types-aspects-entities/entityAspectAndNamedTypes.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityAspectArrayEnumDefault.sap.csn",
+      "output": "tests/types-aspects-entities/entityAspectArrayEnumDefault.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.sap.csn",
+      "status": "failed",
+      "diagnostics": [
+        "<recompile>.csn:41: Error[ref-undefined-enum]: Enum symbol “junk” is not defined in “Status” (in entity:“Customer”/element:“status”)",
+        "csn.json:1:1-1: Info[api-recompiled-csn]: CSN input had to be recompiled"
+      ]
+    },
+    {
+      "input": "tests/types-aspects-entities/entityBasic.sap.csn",
+      "output": "tests/types-aspects-entities/entityBasic.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityDeepMixedModel.sap.csn",
+      "output": "tests/types-aspects-entities/entityDeepMixedModel.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesAspectColon.sap.csn",
+      "output": "tests/types-aspects-entities/entityIncludesAspectColon.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesAspectExtend.sap.csn",
+      "output": "tests/types-aspects-entities/entityIncludesAspectExtend.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesCompositeAspect.sap.csn",
+      "output": "tests/types-aspects-entities/entityIncludesCompositeAspect.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesStructuredType.sap.csn",
+      "output": "tests/types-aspects-entities/entityIncludesStructuredType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityIncludesTwoAspects.sap.csn",
+      "output": "tests/types-aspects-entities/entityIncludesTwoAspects.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityInlineStructuredType.sap.csn",
+      "output": "tests/types-aspects-entities/entityInlineStructuredType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityKey.sap.csn",
+      "output": "tests/types-aspects-entities/entityKey.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityMultipleKeys.sap.csn",
+      "output": "tests/types-aspects-entities/entityMultipleKeys.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.sap.csn",
+      "output": "tests/types-aspects-entities/entityTwoAspectsAndStructuredType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesArrayType.sap.csn",
+      "output": "tests/types-aspects-entities/entityUsesArrayType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesEnumType.sap.csn",
+      "output": "tests/types-aspects-entities/entityUsesEnumType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesNamedType.sap.csn",
+      "output": "tests/types-aspects-entities/entityUsesNamedType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/entityUsesStructuredType.sap.csn",
+      "output": "tests/types-aspects-entities/entityUsesStructuredType.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/enumDefault.sap.csn",
+      "output": "tests/types-aspects-entities/enumDefault.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/enumInteger.sap.csn",
+      "output": "tests/types-aspects-entities/enumInteger.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/enumString.sap.csn",
+      "output": "tests/types-aspects-entities/enumString.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/enumStringExplicit.sap.csn",
+      "output": "tests/types-aspects-entities/enumStringExplicit.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/inlineEnum.sap.csn",
+      "output": "tests/types-aspects-entities/inlineEnum.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/namespace-aspect-mixed.sap.csn",
+      "output": "tests/types-aspects-entities/namespace-aspect-mixed.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/namespace-basic.sap.csn",
+      "output": "tests/types-aspects-entities/namespace-basic.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/structuredTypeNested.sap.csn",
+      "output": "tests/types-aspects-entities/structuredTypeNested.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeArrayNamed.sap.csn",
+      "output": "tests/types-aspects-entities/typeArrayNamed.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeArrayScalar.sap.csn",
+      "output": "tests/types-aspects-entities/typeArrayScalar.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeArrayStructured.sap.csn",
+      "output": "tests/types-aspects-entities/typeArrayStructured.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeDerived.sap.csn",
+      "output": "tests/types-aspects-entities/typeDerived.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeIncludesAspect.sap.csn",
+      "output": "tests/types-aspects-entities/typeIncludesAspect.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeIncludesTwoAspects.sap.csn",
+      "output": "tests/types-aspects-entities/typeIncludesTwoAspects.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeOfSameEntityElement.sap.csn",
+      "output": "tests/types-aspects-entities/typeOfSameEntityElement.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeReferenceElement.sap.csn",
+      "output": "tests/types-aspects-entities/typeReferenceElement.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeScalar.sap.csn",
+      "output": "tests/types-aspects-entities/typeScalar.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/types-aspects-entities/typeStructured.sap.csn",
+      "output": "tests/types-aspects-entities/typeStructured.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-action-parameters.sap.csn",
+      "output": "tests/validation/validation-action-parameters.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-action-structured-parameter.sap.csn",
+      "output": "tests/validation/validation-action-structured-parameter.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-aspect-propagation.sap.csn",
+      "output": "tests/validation/validation-aspect-propagation.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-aspect-type-combination.sap.csn",
+      "output": "tests/validation/validation-aspect-type-combination.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-collection-element-type.sap.csn",
+      "output": "tests/validation/validation-collection-element-type.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-collection-mandatory.sap.csn",
+      "output": "tests/validation/validation-collection-mandatory.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-enum.sap.csn",
+      "output": "tests/validation/validation-enum.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-format-email.sap.csn",
+      "output": "tests/validation/validation-format-email.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-format-message.sap.csn",
+      "output": "tests/validation/validation-format-message.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-format.sap.csn",
+      "output": "tests/validation/validation-format.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-function-parameters.sap.csn",
+      "output": "tests/validation/validation-function-parameters.sap.sql",
+      "status": "empty",
+      "statements": 0,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-inline-enum.sap.csn",
+      "output": "tests/validation/validation-inline-enum.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-inline-structured.sap.csn",
+      "output": "tests/validation/validation-inline-structured.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-integrity-disabled.sap.csn",
+      "output": "tests/validation/validation-integrity-disabled.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-integrity-enabled.sap.csn",
+      "output": "tests/validation/validation-integrity-enabled.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-mandatory-message.sap.csn",
+      "output": "tests/validation/validation-mandatory-message.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-mandatory.sap.csn",
+      "output": "tests/validation/validation-mandatory.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-mixed.sap.csn",
+      "output": "tests/validation/validation-mixed.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-named-type-format.sap.csn",
+      "output": "tests/validation/validation-named-type-format.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-named-type-range.sap.csn",
+      "output": "tests/validation/validation-named-type-range.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-not-null-vs-mandatory.sap.csn",
+      "output": "tests/validation/validation-not-null-vs-mandatory.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-not-null.sap.csn",
+      "output": "tests/validation/validation-not-null.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-projection-propagation.sap.csn",
+      "output": "tests/validation/validation-projection-propagation.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-projection-subset.sap.csn",
+      "output": "tests/validation/validation-projection-subset.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-range-decimal.sap.csn",
+      "output": "tests/validation/validation-range-decimal.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-range-integer.sap.csn",
+      "output": "tests/validation/validation-range-integer.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-range-message.sap.csn",
+      "output": "tests/validation/validation-range-message.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-range-open.sap.csn",
+      "output": "tests/validation/validation-range-open.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-readonly-mandatory-combination.sap.csn",
+      "output": "tests/validation/validation-readonly-mandatory-combination.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-readonly.sap.csn",
+      "output": "tests/validation/validation-readonly.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-structured.sap.csn",
+      "output": "tests/validation/validation-structured.sap.sql",
+      "status": "generated",
+      "statements": 1,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-target-multiple.sap.csn",
+      "output": "tests/validation/validation-target-multiple.sap.sql",
+      "status": "generated",
+      "statements": 3,
+      "diagnostics": []
+    },
+    {
+      "input": "tests/validation/validation-target.sap.csn",
+      "output": "tests/validation/validation-target.sap.sql",
+      "status": "generated",
+      "statements": 2,
+      "diagnostics": []
+    }
+  ]
+}

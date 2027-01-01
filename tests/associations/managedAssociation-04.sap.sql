@@ -1,0 +1,12 @@
+CREATE TABLE OptionLists (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE CustomFields (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  optionList_ID INTEGER,
+  PRIMARY KEY(ID)
+);

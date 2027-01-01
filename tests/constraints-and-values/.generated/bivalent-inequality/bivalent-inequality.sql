@@ -1,0 +1,7 @@
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  "a" INTEGER,
+  "b" INTEGER,
+  "different" BOOLEAN GENERATED ALWAYS AS ("a" IS DISTINCT FROM "b") STORED,
+  PRIMARY KEY("id")
+);

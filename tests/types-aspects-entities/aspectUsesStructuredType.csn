@@ -1,0 +1,43 @@
+{
+  "definitions": {
+    "Address": {
+      "kind": "type",
+      "elements": {
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Contactable": {
+      "kind": "aspect",
+      "elements": {
+        "address": {
+          "type": "Address"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Contactable"
+      ],
+      "elements": {
+        "address": {
+          "type": "Address"
+        },
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

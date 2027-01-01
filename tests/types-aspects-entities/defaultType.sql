@@ -1,0 +1,5 @@
+CREATE TABLE Customer (
+  id INTEGER NOT NULL,
+  status VARCHAR(255) DEFAULT 'ACTIVE',
+  PRIMARY KEY(id)
+);

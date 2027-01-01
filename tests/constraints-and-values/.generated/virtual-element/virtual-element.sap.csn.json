@@ -1,0 +1,24 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Check whether a virtual field is excluded from persisted columns.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "transient": {
+          "@Core.Computed": true,
+          "virtual": true,
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,71 @@
+{
+  "definitions": {
+    "Status": {
+      "kind": "type",
+      "type": "cds.String",
+      "enum": {
+        "active": {},
+        "inactive": {}
+      }
+    },
+    "Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45,
+      "@assert.format": "^[A-Z0-9-]+$"
+    },
+    "Audited": {
+      "kind": "aspect",
+      "elements": {
+        "createdAt": {
+          "type": "cds.Timestamp",
+          "@readonly": true
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Audited"
+      ],
+      "elements": {
+        "createdAt": {
+          "type": "cds.Timestamp",
+          "@readonly": true
+        },
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "@assert.format": "^[A-Z0-9-]+$",
+          "type": "Code",
+          "@mandatory": true
+        },
+        "name": {
+          "type": "cds.String",
+          "@mandatory": true
+        },
+        "status": {
+          "type": "Status",
+          "@assert.range": true
+        },
+        "discountPercentage": {
+          "type": "cds.Decimal",
+          "precision": 5,
+          "scale": 2,
+          "@assert.range": [
+            0,
+            100
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,64 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare whether selected columns preserve projection order rather than source order.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "a": {
+          "type": "cds.Integer"
+        },
+        "b": {
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "P": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "b"
+            ]
+          },
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "a"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "b": {
+          "type": "cds.Integer"
+        },
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "a": {
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

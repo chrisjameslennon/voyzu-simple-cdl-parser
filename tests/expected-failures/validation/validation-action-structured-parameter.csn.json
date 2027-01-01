@@ -1,0 +1,42 @@
+{
+  "definitions": {
+    "Contact": {
+      "kind": "type",
+      "elements": {
+        "name": {
+          "@assert.format": "^[A-Z].*",
+          "type": "cds.String",
+          "length": 100
+        },
+        "priority": {
+          "@assert.range": [
+            1,
+            10
+          ],
+          "type": "cds.Integer"
+        },
+        "address": {
+          "type": "cds.String",
+          "notNull": true
+        }
+      }
+    },
+    "ContactService": {
+      "kind": "service"
+    },
+    "ContactService.addContact": {
+      "kind": "action",
+      "params": {
+        "contact": {
+          "type": "Contact",
+          "notNull": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

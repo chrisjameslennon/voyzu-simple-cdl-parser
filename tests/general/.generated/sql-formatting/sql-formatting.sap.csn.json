@@ -1,0 +1,23 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare exact whitespace, punctuation, indentation, casing and blank lines for a minimal table.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String",
+          "length": 10
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

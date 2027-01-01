@@ -1,0 +1,1 @@
+aspect Named { name: String; } entity E : Named { key id: Integer; } extend E with { extra: String; }; annotate E with @label: 'Entity' { name @label: 'Name'; extra @flags: [true, false]; }; entity P as projection on E { id, name, extra };

@@ -1,0 +1,16 @@
+CREATE TABLE erp_Target (
+  id INTEGER NOT NULL,
+  PRIMARY KEY(id)
+);
+
+CREATE TABLE erp_Source (
+  id INTEGER NOT NULL,
+  target_id INTEGER,
+  PRIMARY KEY(id)
+);
+
+ALTER TABLE erp_Source
+ADD CONSTRAINT c__erp_Source_target
+FOREIGN KEY(target_id)
+REFERENCES erp_Target(id)
+DEFERRABLE INITIALLY DEFERRED;

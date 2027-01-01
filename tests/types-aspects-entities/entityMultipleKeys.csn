@@ -1,0 +1,26 @@
+{
+  "definitions": {
+    "Translation": {
+      "kind": "entity",
+      "elements": {
+        "entityId": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "language": {
+          "type": "cds.String",
+          "length": 5,
+          "key": true
+        },
+        "text": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

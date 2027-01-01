@@ -1,0 +1,24 @@
+{
+  "definitions": {
+    "Example": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "@simplecdl.persistence.identity": true,
+          "key": true
+        },
+        "value": {
+          "type": "cds.String",
+          "length": 100
+        }
+      },
+      "@simplecdl.transport.deny.write": true
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

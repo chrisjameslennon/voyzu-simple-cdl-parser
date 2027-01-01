@@ -1,0 +1,16 @@
+{
+  "definitions": {
+    "commentLine": {
+      "kind": "type",
+      "type": "cds.String",
+      "default": {
+        "val": "hello"
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

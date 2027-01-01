@@ -1,0 +1,5 @@
+CREATE TABLE Person (
+  id INTEGER NOT NULL,
+  age INTEGER,
+  PRIMARY KEY(id)
+);

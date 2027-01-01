@@ -1,0 +1,38 @@
+{
+  "definitions": {
+    "Tags": {
+      "kind": "type",
+      "items": {
+        "type": "cds.String"
+      }
+    },
+    "Taggable": {
+      "kind": "aspect",
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "Product": {
+      "kind": "entity",
+      "includes": [
+        "Taggable"
+      ],
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        },
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

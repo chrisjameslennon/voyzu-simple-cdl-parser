@@ -1,0 +1,20 @@
+CREATE TABLE Products (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE SalesOrders (
+  ID INTEGER NOT NULL,
+  orderDate DATE,
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE SalesOrderLines (
+  ID INTEGER NOT NULL,
+  order_ID INTEGER,
+  product_ID INTEGER,
+  quantity INTEGER,
+  unitPrice DECIMAL(12, 2),
+  PRIMARY KEY(ID)
+);

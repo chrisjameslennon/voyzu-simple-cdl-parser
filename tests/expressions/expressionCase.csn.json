@@ -1,0 +1,62 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "priceBand": {
+          "@Core.Computed": true,
+          "type": "cds.String",
+          "value": {
+            "stored": true,
+            "xpr": [
+              "case",
+              "when",
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              ">",
+              {
+                "val": 100
+              },
+              "then",
+              {
+                "val": "HIGH"
+              },
+              "when",
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              ">",
+              {
+                "val": 50
+              },
+              "then",
+              {
+                "val": "MEDIUM"
+              },
+              "else",
+              {
+                "val": "LOW"
+              },
+              "end"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

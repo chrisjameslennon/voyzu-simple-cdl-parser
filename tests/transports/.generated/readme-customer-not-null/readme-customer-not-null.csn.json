@@ -1,0 +1,37 @@
+{
+  "definitions": {
+    "Customer": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "@simplecdl.persistence.identity": true,
+          "key": true
+        },
+        "name": {
+          "type": "cds.String",
+          "length": 100,
+          "notNull": true,
+          "@simplecdl.transport.mandatory.onCreateAndUpdate": true,
+          "@simplecdl.transport.deny.delete": true,
+          "doc": "Customer name."
+        },
+        "email": {
+          "type": "cds.String",
+          "length": 254,
+          "notNull": true,
+          "@simplecdl.transport.mandatory.onCreateAndUpdate": true,
+          "@simplecdl.transport.deny.delete": true,
+          "@simplecdl.transport.format": "email",
+          "doc": "Customer email address."
+        }
+      },
+      "doc": "A customer of the business."
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

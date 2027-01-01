@@ -1,0 +1,5 @@
+CREATE TABLE Person (
+  id INTEGER NOT NULL,
+  email VARCHAR(255),
+  PRIMARY KEY(id)
+);

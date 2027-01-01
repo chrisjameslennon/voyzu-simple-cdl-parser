@@ -1,0 +1,37 @@
+name: Simple CDL Regression Tests
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/test.yml'
+      - 'src/**'
+      - 'tests/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - 'tsconfig.json'
+  pull_request:
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: npm run typecheck
+      - name: Bootstrap missing baseline
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          if [ ! -f tests/compiler/sap-reference.json ]; then
+            npm run fixtures:sap
+            npm run test:sap
+            git config user.name github-actions
+            git config user.email github-actions@github.com
+            git add tests/compiler/sap-reference.json
+            git commit -m "Establish SAP reference baseline"
+            git push
+          fi
+      - run: npm test

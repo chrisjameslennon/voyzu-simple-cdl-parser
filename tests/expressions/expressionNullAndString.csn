@@ -1,0 +1,117 @@
+{
+  "definitions": {
+    "Customers": {
+      "kind": "entity",
+      "elements": {
+        "firstName": {
+          "type": "cds.String"
+        },
+        "lastName": {
+          "type": "cds.String"
+        },
+        "code": {
+          "type": "cds.String"
+        },
+        "fullName": {
+          "type": "cds.String",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "firstName"
+                ]
+              },
+              "||",
+              {
+                "val": " "
+              },
+              "||",
+              {
+                "ref": [
+                  "lastName"
+                ]
+              }
+            ]
+          }
+        },
+        "codeIsNull": {
+          "type": "cds.Boolean",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "code"
+                ]
+              },
+              "is",
+              "null"
+            ]
+          }
+        },
+        "codeIsNotNull": {
+          "type": "cds.Boolean",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "code"
+                ]
+              },
+              "is",
+              "not",
+              "null"
+            ]
+          }
+        },
+        "codeLike": {
+          "type": "cds.Boolean",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "code"
+                ]
+              },
+              "like",
+              {
+                "val": "VIP%"
+              }
+            ]
+          }
+        },
+        "codeNotLike": {
+          "type": "cds.Boolean",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "code"
+                ]
+              },
+              "not",
+              "like",
+              {
+                "val": "VIP%"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

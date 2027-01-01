@@ -1,0 +1,51 @@
+{
+  "definitions": {
+    "Source": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "internalField": {
+          "type": "cds.String"
+        },
+        "creationDate": {
+          "type": "cds.Timestamp"
+        }
+      }
+    },
+    "ProjectionExcluding": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "Source"
+          ]
+        },
+        "columns": [
+          "*"
+        ],
+        "excluding": [
+          "internalField",
+          "creationDate"
+        ]
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer"
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,23 @@
+{
+  "definitions": {
+    "Foo": {
+      "kind": "entity",
+      "@test.booleanTrue": true,
+      "@test.booleanFalse": false,
+      "@test.stringValue": "hello",
+      "@test.integerValue": 42,
+      "@test.decimalValue": 12.5,
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

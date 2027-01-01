@@ -1,0 +1,42 @@
+{
+  "definitions": {
+    "Contact": {
+      "kind": "type",
+      "elements": {
+        "name": {
+          "type": "cds.String",
+          "length": 100,
+          "@assert.format": "^[A-Z].*"
+        },
+        "priority": {
+          "type": "cds.Integer",
+          "@assert.range": [
+            1,
+            10
+          ]
+        },
+        "address": {
+          "type": "cds.String",
+          "notNull": true
+        }
+      }
+    },
+    "ContactService": {
+      "kind": "service"
+    },
+    "ContactService.addContact": {
+      "kind": "action",
+      "params": {
+        "contact": {
+          "type": "Contact",
+          "notNull": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

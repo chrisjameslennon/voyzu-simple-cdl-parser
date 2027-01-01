@@ -1,0 +1,192 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "OrderLine": {
+      "kind": "aspect",
+      "elements": {
+        "lineNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "product": {
+          "type": "cds.Association",
+          "target": "Products",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "Shipment": {
+      "kind": "aspect",
+      "elements": {
+        "shipmentNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "lines": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "OrderLine"
+        }
+      }
+    },
+    "SalesOrders": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "shipments": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "Shipment",
+          "target": "SalesOrders.shipments",
+          "on": [
+            {
+              "ref": [
+                "shipments",
+                "salesorders"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SalesOrders.shipments": {
+      "kind": "entity",
+      "includes": [
+        "Shipment"
+      ],
+      "elements": {
+        "salesorders": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "SalesOrders",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "shipmentNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "lines": {
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": "OrderLine",
+          "target": "SalesOrders.shipments.lines",
+          "on": [
+            {
+              "ref": [
+                "lines",
+                "shipments"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "SalesOrders.shipments.lines": {
+      "kind": "entity",
+      "includes": [
+        "OrderLine"
+      ],
+      "elements": {
+        "shipments": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "SalesOrders.shipments",
+          "keys": [
+            {
+              "ref": [
+                "salesorders"
+              ]
+            },
+            {
+              "ref": [
+                "shipmentNo"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "lineNo": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "product": {
+          "type": "cds.Association",
+          "target": "Products",
+          "@assert.integrity": "DB",
+          "keys": [
+            {
+              "ref": [
+                "ID"
+              ]
+            }
+          ]
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,107 @@
+{
+  "definitions": {
+    "T": {
+      "kind": "entity",
+      "doc": "Compare alias allocation and reuse for two associations to the same entity.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "amount": {
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "a": {
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        },
+        "total": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "value": {
+            "xpr": [
+              {
+                "ref": [
+                  "a",
+                  "amount"
+                ]
+              },
+              "+",
+              {
+                "ref": [
+                  "b",
+                  "amount"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "P": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "total"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "total": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "$calc": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

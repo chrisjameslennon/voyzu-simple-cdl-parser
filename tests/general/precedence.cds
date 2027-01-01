@@ -1,0 +1,1 @@
+entity E { a: Integer; b: Integer; c: Integer; value: Integer = a + b * c stored; grouped: Integer = (a + b) * c stored; negative: Integer = -a stored; choice: Integer = a > 0 ? b > 0 ? 1 : 2 : 3 stored; }

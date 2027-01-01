@@ -1,0 +1,18 @@
+EXPECTED: compiler rejection / no CSN output.
+
+Reason:
+Current CDS does not support default values for arrays. Therefore the literal
+
+  [ 1, 'two', {three:4} ]
+
+cannot be exercised using the same `type ... default ...` technique as the
+scalar literals.
+
+The array is still a valid CDL literal in contexts that accept array literals.
+This negative fixture records the important boundary explicitly rather than
+inventing CSN that SAP's compiler would not produce.
+
+Observed diagnostics (SAP CDS compiler 7.1.1):
+literalArrayWillError.cds:8:64-65: Error[syntax-unexpected-token]: Mismatched ‘[’, expecting ‹Value›, ‘(’, ‘case’, ‘exists’, ‘not’
+literalArrayWillError.cds:8:66-67: Error[type-unexpected-default-array]: Unexpected ‘default’ for an array (in type:“literalArrayWillError”)
+literalArrayWillError.cds:8:67-68: Error[syntax-unexpected-token]: Mismatched ‘,’, expecting ‹Comparison›, ‹Operator›, ‘;’, ‘?’, ‘@’, ‘and’, ‘between’, ‘in’, ‘is’, ‘like’, ‘not’, ‘null’, ‘or’, ‹EOF›

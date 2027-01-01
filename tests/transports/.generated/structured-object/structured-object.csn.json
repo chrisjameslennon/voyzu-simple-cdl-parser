@@ -1,0 +1,39 @@
+{
+  "definitions": {
+    "Address": {
+      "kind": "type",
+      "elements": {
+        "city": {
+          "type": "cds.String",
+          "length": 100,
+          "@simplecdl.transport.mandatory.onCreateAndUpdate": true,
+          "@simplecdl.transport.deny.delete": true
+        },
+        "postcode": {
+          "type": "cds.String",
+          "length": 20
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "@simplecdl.persistence.identity": true,
+          "key": true
+        },
+        "address": {
+          "type": "Address",
+          "@simplecdl.transport.mandatory.onCreateAndUpdate": true,
+          "@simplecdl.transport.deny.delete": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

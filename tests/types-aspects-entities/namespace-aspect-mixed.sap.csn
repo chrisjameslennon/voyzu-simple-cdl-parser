@@ -1,0 +1,53 @@
+{
+  "namespace": "voyzu.identity",
+  "definitions": {
+    "voyzu.identity.Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "voyzu.identity.Identified": {
+      "kind": "aspect",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "voyzu.identity.Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "type": "voyzu.identity.Code",
+          "length": 45
+        }
+      }
+    },
+    "voyzu.identity.User": {
+      "kind": "entity",
+      "includes": [
+        "voyzu.identity.Identified",
+        "voyzu.identity.Coded"
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "voyzu.identity.Code",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

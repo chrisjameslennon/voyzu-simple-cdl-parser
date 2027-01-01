@@ -1,0 +1,98 @@
+{
+  "definitions": {
+    "LiteralExpressions": {
+      "kind": "entity",
+      "elements": {
+        "base": {
+          "type": "cds.Integer"
+        },
+        "literalTrue": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "val": true
+          }
+        },
+        "literalFalse": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "val": false
+          }
+        },
+        "literalNull": {
+          "@Core.Computed": true,
+          "type": "cds.String",
+          "value": {
+            "stored": true,
+            "val": null
+          }
+        },
+        "literalInteger": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "value": {
+            "stored": true,
+            "val": 11
+          }
+        },
+        "literalDecimal": {
+          "@Core.Computed": true,
+          "type": "cds.Decimal",
+          "value": {
+            "stored": true,
+            "val": 2.4
+          }
+        },
+        "literalExponentInteger": {
+          "@Core.Computed": true,
+          "type": "cds.Double",
+          "value": {
+            "stored": true,
+            "val": "1e3",
+            "literal": "number"
+          }
+        },
+        "literalExponentSmall": {
+          "@Core.Computed": true,
+          "type": "cds.Double",
+          "value": {
+            "stored": true,
+            "val": 1.23e-11
+          }
+        },
+        "literalString": {
+          "@Core.Computed": true,
+          "type": "cds.String",
+          "value": {
+            "stored": true,
+            "val": "A string"
+          }
+        },
+        "literalEscapedString": {
+          "@Core.Computed": true,
+          "type": "cds.String",
+          "value": {
+            "stored": true,
+            "val": "A string's literal"
+          }
+        },
+        "literalBacktickString": {
+          "@Core.Computed": true,
+          "type": "cds.String",
+          "value": {
+            "stored": true,
+            "val": "A string\n paragraph"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

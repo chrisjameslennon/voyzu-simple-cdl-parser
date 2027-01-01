@@ -1,0 +1,71 @@
+{
+  "definitions": {
+    "Status": {
+      "kind": "type",
+      "type": "cds.String",
+      "enum": {
+        "active": {},
+        "inactive": {}
+      }
+    },
+    "Code": {
+      "kind": "type",
+      "@assert.format": "^[A-Z0-9-]+$",
+      "type": "cds.String",
+      "length": 45
+    },
+    "Audited": {
+      "kind": "aspect",
+      "elements": {
+        "createdAt": {
+          "@readonly": true,
+          "type": "cds.Timestamp"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Audited"
+      ],
+      "elements": {
+        "createdAt": {
+          "@readonly": true,
+          "type": "cds.Timestamp"
+        },
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "@mandatory": true,
+          "@assert.format": "^[A-Z0-9-]+$",
+          "type": "Code",
+          "length": 45
+        },
+        "name": {
+          "@mandatory": true,
+          "type": "cds.String"
+        },
+        "status": {
+          "@assert.range": true,
+          "type": "Status"
+        },
+        "discountPercentage": {
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "cds.Decimal",
+          "precision": 5,
+          "scale": 2
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

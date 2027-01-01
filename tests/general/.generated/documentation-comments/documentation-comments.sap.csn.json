@@ -1,0 +1,24 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compile with documentation capture enabled; compare CSN doc properties and any PostgreSQL comments.",
+      "elements": {
+        "id": {
+          "doc": "Identifier documentation.",
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "name": {
+          "doc": "Name documentation.",
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

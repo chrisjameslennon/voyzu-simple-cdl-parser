@@ -1,0 +1,45 @@
+{
+  "definitions": {
+    "literalString": {
+      "kind": "type",
+      "type": "cds.String",
+      "default": {
+        "val": "A string's literal"
+      }
+    },
+    "commentDoc": {
+      "kind": "type",
+      "type": "cds.String",
+      "default": {
+        "val": "hello"
+      },
+      "doc": "This is a doc comment. It must appear in CSN as the doc property."
+    },
+    "ImportedTextValues": {
+      "kind": "entity",
+      "elements": {
+        "ID": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "text": {
+          "default": {
+            "val": "A string's literal"
+          },
+          "type": "literalString"
+        },
+        "documentedText": {
+          "default": {
+            "val": "hello"
+          },
+          "type": "commentDoc"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,93 @@
+{
+  "definitions": {
+    "T": {
+      "kind": "entity",
+      "doc": "Compare join type and ON condition when a projection selects a calculated association path.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "amount": {
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "t": {
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        },
+        "amount": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "value": {
+            "xpr": [
+              {
+                "ref": [
+                  "t",
+                  "amount"
+                ]
+              },
+              "+",
+              {
+                "val": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    "P": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "amount"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "amount": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "$calc": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,76 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Check whether the custom cascade annotation on a composition controls its generated backlink (SAP may ignore it).",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "children": {
+          "@voyzu.persistence.cascadeDelete": false,
+          "@assert.integrity": true,
+          "type": "cds.Composition",
+          "cardinality": {
+            "max": "*"
+          },
+          "targetAspect": {
+            "elements": {
+              "n": {
+                "key": true,
+                "type": "cds.Integer"
+              }
+            }
+          },
+          "target": "E.children",
+          "on": [
+            {
+              "ref": [
+                "children",
+                "up_"
+              ]
+            },
+            "=",
+            {
+              "ref": [
+                "$self"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "E.children": {
+      "kind": "entity",
+      "elements": {
+        "up_": {
+          "key": true,
+          "type": "cds.Association",
+          "cardinality": {
+            "min": 1,
+            "max": 1
+          },
+          "target": "E",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ],
+          "notNull": true
+        },
+        "n": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

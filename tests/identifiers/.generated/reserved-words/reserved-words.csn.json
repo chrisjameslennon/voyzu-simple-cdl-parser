@@ -1,0 +1,19 @@
+{
+  "definitions": {
+    "Order": {
+      "kind": "entity",
+      "elements": {
+        "select": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      },
+      "doc": "Compare SQL quoting of a reserved table and column name."
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

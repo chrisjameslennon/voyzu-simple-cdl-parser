@@ -1,0 +1,26 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare the flattened column name of a structured element.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "address": {
+          "elements": {
+            "city": {
+              "type": "cds.String"
+            }
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

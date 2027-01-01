@@ -1,0 +1,16 @@
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  PRIMARY KEY("id")
+);
+
+CREATE TABLE "E_children" (
+  "e_id" INTEGER NOT NULL,
+  "n" INTEGER NOT NULL,
+  PRIMARY KEY("e_id", "n")
+);
+
+ALTER TABLE "E_children"
+ADD CONSTRAINT "c__E_children_e"
+FOREIGN KEY("e_id")
+REFERENCES "E"("id")
+DEFERRABLE INITIALLY DEFERRED;

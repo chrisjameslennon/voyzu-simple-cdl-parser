@@ -1,0 +1,1 @@
+InvalidDefinitionError: Example: entity transport annotations must be boolean deny.write or deny.update flags; found @simplecdl.transport.mandatory.onCreateAndUpdate

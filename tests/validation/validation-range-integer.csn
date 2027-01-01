@@ -1,0 +1,25 @@
+{
+  "definitions": {
+    "Person": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "age": {
+          "type": "cds.Integer",
+          "@assert.range": [
+            0,
+            130
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

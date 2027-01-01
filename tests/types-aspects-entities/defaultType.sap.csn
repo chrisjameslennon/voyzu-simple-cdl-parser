@@ -1,0 +1,31 @@
+{
+  "definitions": {
+    "StatusCode": {
+      "kind": "type",
+      "type": "cds.String",
+      "default": {
+        "val": "ACTIVE"
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "status": {
+          "type": "StatusCode",
+          "default": {
+            "val": "ACTIVE"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

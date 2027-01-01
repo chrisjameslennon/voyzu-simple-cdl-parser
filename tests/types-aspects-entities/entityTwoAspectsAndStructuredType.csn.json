@@ -1,0 +1,55 @@
+{
+  "definitions": {
+    "Address": {
+      "kind": "type",
+      "elements": {
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Contactable": {
+      "kind": "aspect",
+      "elements": {
+        "address": {
+          "type": "Address"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Named",
+        "Contactable"
+      ],
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

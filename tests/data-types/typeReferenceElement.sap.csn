@@ -1,0 +1,32 @@
+{
+  "definitions": {
+    "Author": {
+      "kind": "entity",
+      "elements": {
+        "firstName": {
+          "type": "cds.String",
+          "length": 100
+        }
+      }
+    },
+    "Book": {
+      "kind": "entity",
+      "elements": {
+        "authorName": {
+          "type": {
+            "ref": [
+              "Author",
+              "firstName"
+            ]
+          },
+          "length": 100
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

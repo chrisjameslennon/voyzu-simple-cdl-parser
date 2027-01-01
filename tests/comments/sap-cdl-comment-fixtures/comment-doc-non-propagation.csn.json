@@ -1,0 +1,34 @@
+{
+  "definitions": {
+    "CommentSource": {
+      "kind": "entity",
+      "doc": "Documentation attached to CommentSource.",
+      "elements": {
+        "name": {
+          "doc": "Documentation attached to CommentSource.name.",
+          "type": "cds.String"
+        }
+      }
+    },
+    "CommentProjection": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "CommentSource"
+          ]
+        }
+      },
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

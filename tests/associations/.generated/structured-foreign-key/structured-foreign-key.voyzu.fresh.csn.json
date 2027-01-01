@@ -1,0 +1,48 @@
+{
+  "definitions": {
+    "T": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "elements": {
+            "a": {
+              "type": "cds.Integer"
+            },
+            "b": {
+              "type": "cds.String",
+              "length": 2
+            }
+          },
+          "key": true
+        }
+      },
+      "doc": "Compare recursive flattening of a structured target key."
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "t": {
+          "type": "cds.Association",
+          "target": "T",
+          "@assert.integrity": true,
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

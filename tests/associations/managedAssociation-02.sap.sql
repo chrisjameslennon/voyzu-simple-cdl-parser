@@ -1,0 +1,12 @@
+CREATE TABLE Suppliers (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE PurchaseOrders (
+  ID INTEGER NOT NULL,
+  orderDate DATE,
+  supplier_ID INTEGER,
+  PRIMARY KEY(ID)
+);

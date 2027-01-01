@@ -1,0 +1,5 @@
+CREATE TABLE E (
+  id INTEGER NOT NULL,
+  value VARCHAR(255),
+  PRIMARY KEY(id)
+);

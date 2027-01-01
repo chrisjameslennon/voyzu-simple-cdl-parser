@@ -1,0 +1,12 @@
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  PRIMARY KEY("id")
+);
+
+CREATE VIEW "P1" AS SELECT
+  "E_0"."id"
+FROM "E" AS "E_0";
+
+CREATE VIEW "P2" AS SELECT
+  "P1_0"."id"
+FROM "P1" AS "P1_0";

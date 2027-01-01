@@ -1,0 +1,5 @@
+CREATE TABLE E (
+  id INTEGER NOT NULL,
+  status VARCHAR(8) DEFAULT 'O',
+  PRIMARY KEY(id)
+);

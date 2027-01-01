@@ -1,0 +1,31 @@
+{
+  "definitions": {
+    "Person": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "requiredAtDatabase": {
+          "type": "cds.String",
+          "notNull": true
+        },
+        "requiredOnInput": {
+          "@mandatory": true,
+          "type": "cds.String"
+        },
+        "requiredAndNotNull": {
+          "@mandatory": true,
+          "type": "cds.String",
+          "notNull": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

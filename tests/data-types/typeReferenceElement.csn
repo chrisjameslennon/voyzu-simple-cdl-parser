@@ -1,0 +1,32 @@
+{
+  "definitions": {
+    "Author": {
+      "kind": "entity",
+      "elements": {
+        "firstName": {
+          "type": "cds.String",
+          "length": 100
+        }
+      }
+    },
+    "Book": {
+      "kind": "entity",
+      "elements": {
+        "authorName": {
+          "length": 100,
+          "type": {
+            "ref": [
+              "Author",
+              "firstName"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,76 @@
+{
+  "definitions": {
+    "Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45,
+      "@test.target": "type"
+    },
+    "Named": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String",
+          "@test.target": "aspect-element"
+        }
+      },
+      "@test.target": "aspect"
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Named"
+      ],
+      "elements": {
+        "name": {
+          "type": "cds.String",
+          "@test.target": "aspect-element"
+        },
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "@test.target": "entity-element",
+          "type": "Code"
+        },
+        "status": {
+          "type": "cds.String",
+          "enum": {
+            "open": {
+              "@test.target": "enum-value"
+            },
+            "closed": {
+              "@test.target": "enum-value"
+            }
+          }
+        }
+      },
+      "@test.target": "entity"
+    },
+    "CustomerService": {
+      "kind": "service",
+      "@test.target": "service"
+    },
+    "CustomerService.lookup": {
+      "kind": "action",
+      "params": {
+        "code": {
+          "length": 45,
+          "@test.target": "parameter",
+          "type": "Code"
+        }
+      },
+      "returns": {
+        "type": "cds.String"
+      },
+      "@test.target": "action"
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

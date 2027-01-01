@@ -1,0 +1,52 @@
+{
+  "definitions": {
+    "Status": {
+      "kind": "type",
+      "type": "cds.String",
+      "enum": {
+        "active": {},
+        "inactive": {}
+      }
+    },
+    "Tags": {
+      "kind": "type",
+      "items": {
+        "type": "cds.String"
+      }
+    },
+    "Taggable": {
+      "kind": "aspect",
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Taggable"
+      ],
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        },
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "status": {
+          "type": "Status",
+          "default": {
+            "#": "junk"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

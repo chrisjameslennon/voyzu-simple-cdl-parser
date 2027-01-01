@@ -1,0 +1,37 @@
+{
+  "definitions": {
+    "Percentage": {
+      "kind": "type",
+      "@assert.range": [
+        0,
+        100
+      ],
+      "type": "cds.Decimal",
+      "precision": 5,
+      "scale": 2
+    },
+    "Product": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "discountPercentage": {
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "Percentage",
+          "precision": 5,
+          "scale": 2
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

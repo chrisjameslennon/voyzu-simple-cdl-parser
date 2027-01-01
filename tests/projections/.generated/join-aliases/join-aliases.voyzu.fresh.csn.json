@@ -1,0 +1,107 @@
+{
+  "definitions": {
+    "T": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "amount": {
+          "type": "cds.Integer"
+        }
+      },
+      "doc": "Compare alias allocation and reuse for two associations to the same entity."
+    },
+    "E": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "a": {
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        },
+        "b": {
+          "type": "cds.Association",
+          "target": "T",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        },
+        "total": {
+          "type": "cds.Integer",
+          "@Core.Computed": true,
+          "value": {
+            "xpr": [
+              {
+                "ref": [
+                  "a",
+                  "amount"
+                ]
+              },
+              "+",
+              {
+                "ref": [
+                  "b",
+                  "amount"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "P": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "total"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "total": {
+          "type": "cds.Integer",
+          "@Core.Computed": true,
+          "$calc": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

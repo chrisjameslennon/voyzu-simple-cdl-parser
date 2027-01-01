@@ -1,0 +1,237 @@
+{
+  "definitions": {
+    "OrderLines": {
+      "kind": "entity",
+      "elements": {
+        "quantity": {
+          "type": "cds.Integer"
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "discount": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "multiply": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "*",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              }
+            ]
+          }
+        },
+        "divide": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "/",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              }
+            ]
+          }
+        },
+        "add": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "+",
+              {
+                "ref": [
+                  "discount"
+                ]
+              }
+            ]
+          }
+        },
+        "subtract": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "-",
+              {
+                "ref": [
+                  "discount"
+                ]
+              }
+            ]
+          }
+        },
+        "grouped": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "xpr": [
+                  {
+                    "ref": [
+                      "price"
+                    ]
+                  },
+                  "-",
+                  {
+                    "ref": [
+                      "discount"
+                    ]
+                  }
+                ]
+              },
+              "*",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "ImportedLineAmounts": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "OrderLines"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "quantity"
+            ]
+          },
+          {
+            "ref": [
+              "price"
+            ]
+          },
+          {
+            "ref": [
+              "discount"
+            ]
+          },
+          {
+            "ref": [
+              "multiply"
+            ]
+          },
+          {
+            "ref": [
+              "grouped"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "quantity": {
+          "type": "cds.Integer"
+        },
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "discount": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "multiply": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "$calc": {
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "*",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              }
+            ]
+          }
+        },
+        "grouped": {
+          "type": "cds.Decimal",
+          "@Core.Computed": true,
+          "$calc": {
+            "xpr": [
+              {
+                "xpr": [
+                  {
+                    "ref": [
+                      "price"
+                    ]
+                  },
+                  "-",
+                  {
+                    "ref": [
+                      "discount"
+                    ]
+                  }
+                ]
+              },
+              "*",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

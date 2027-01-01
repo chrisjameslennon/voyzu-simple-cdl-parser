@@ -1,0 +1,40 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare generated column syntax for a stored arithmetic calculation.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "amount": {
+          "type": "cds.Integer"
+        },
+        "doubled": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "amount"
+                ]
+              },
+              "*",
+              {
+                "val": 2
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

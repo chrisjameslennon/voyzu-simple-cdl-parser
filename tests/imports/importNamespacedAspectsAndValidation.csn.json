@@ -1,0 +1,118 @@
+{
+  "definitions": {
+    "UserDiscounts": {
+      "kind": "entity",
+      "includes": [
+        "voyzu.identity.Identified",
+        "voyzu.identity.Coded"
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "voyzu.identity.Code",
+          "length": 45
+        },
+        "discount": {
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "Percentage",
+          "precision": 5,
+          "scale": 2
+        },
+        "user": {
+          "@assert.integrity": true,
+          "type": "cds.Association",
+          "target": "voyzu.identity.User",
+          "keys": [
+            {
+              "ref": [
+                "id"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "voyzu.identity.Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "voyzu.identity.Identified": {
+      "kind": "aspect",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        }
+      }
+    },
+    "voyzu.identity.Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "type": "voyzu.identity.Code",
+          "length": 45
+        }
+      }
+    },
+    "voyzu.identity.User": {
+      "kind": "entity",
+      "includes": [
+        "voyzu.identity.Identified",
+        "voyzu.identity.Coded"
+      ],
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "code": {
+          "type": "voyzu.identity.Code",
+          "length": 45
+        },
+        "name": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Percentage": {
+      "kind": "type",
+      "@assert.range": [
+        0,
+        100
+      ],
+      "type": "cds.Decimal",
+      "precision": 5,
+      "scale": 2
+    },
+    "Product": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "discountPercentage": {
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "Percentage",
+          "precision": 5,
+          "scale": 2
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

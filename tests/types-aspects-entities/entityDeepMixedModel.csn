@@ -1,0 +1,121 @@
+{
+  "definitions": {
+    "Code": {
+      "kind": "type",
+      "type": "cds.String",
+      "length": 45
+    },
+    "Address": {
+      "kind": "type",
+      "elements": {
+        "street": {
+          "type": "cds.String"
+        },
+        "city": {
+          "type": "cds.String"
+        }
+      }
+    },
+    "Tags": {
+      "kind": "type",
+      "items": {
+        "type": "cds.String"
+      }
+    },
+    "Identified": {
+      "kind": "aspect",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        }
+      }
+    },
+    "Coded": {
+      "kind": "aspect",
+      "elements": {
+        "code": {
+          "length": 45,
+          "type": "Code"
+        }
+      }
+    },
+    "Described": {
+      "kind": "aspect",
+      "elements": {
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "MasterData": {
+      "kind": "aspect",
+      "includes": [
+        "Identified",
+        "Coded",
+        "Described"
+      ],
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "type": "Code"
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "MasterData"
+      ],
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "code": {
+          "length": 45,
+          "type": "Code"
+        },
+        "name": {
+          "type": "cds.String"
+        },
+        "address": {
+          "type": "Address"
+        },
+        "tags": {
+          "type": "Tags"
+        },
+        "active": {
+          "type": "cds.Boolean",
+          "default": {
+            "val": true
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

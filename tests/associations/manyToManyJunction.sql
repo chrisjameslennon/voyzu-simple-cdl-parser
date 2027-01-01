@@ -1,0 +1,30 @@
+CREATE TABLE Products (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE PriceLists (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE PriceListItems (
+  product_ID INTEGER NOT NULL,
+  priceList_ID INTEGER NOT NULL,
+  price DECIMAL(12, 2),
+  PRIMARY KEY(product_ID, priceList_ID)
+);
+
+ALTER TABLE PriceListItems
+ADD CONSTRAINT c__PriceListItems_product
+FOREIGN KEY(product_ID)
+REFERENCES Products(ID)
+DEFERRABLE INITIALLY DEFERRED;
+
+ALTER TABLE PriceListItems
+ADD CONSTRAINT c__PriceListItems_priceList
+FOREIGN KEY(priceList_ID)
+REFERENCES PriceLists(ID)
+DEFERRABLE INITIALLY DEFERRED;

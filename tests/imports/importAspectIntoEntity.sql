@@ -1,0 +1,25 @@
+CREATE TABLE Customer (
+  name VARCHAR(255),
+  id INTEGER NOT NULL,
+  PRIMARY KEY(id)
+);
+
+CREATE TABLE Customers (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE SalesOrders (
+  ID INTEGER NOT NULL,
+  orderDate DATE,
+  customer_ID INTEGER,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+ALTER TABLE SalesOrders
+ADD CONSTRAINT c__SalesOrders_customer
+FOREIGN KEY(customer_ID)
+REFERENCES Customers(ID)
+DEFERRABLE INITIALLY DEFERRED;

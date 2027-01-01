@@ -1,0 +1,28 @@
+{
+  "definitions": {
+    "ContactService": {
+      "kind": "service"
+    },
+    "ContactService.addContact": {
+      "kind": "action",
+      "params": {
+        "name": {
+          "type": "cds.String",
+          "@mandatory": true
+        },
+        "priority": {
+          "type": "cds.Integer",
+          "@assert.range": [
+            1,
+            10
+          ]
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

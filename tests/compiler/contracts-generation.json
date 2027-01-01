@@ -1,0 +1,614 @@
+{
+  "summary": {
+    "sources": 146,
+    "generated": 141,
+    "rejected": 5,
+    "unexpected": 0
+  },
+  "results": [
+    {
+      "file": "annotations/annotation-dotted-names.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-flag.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-placement.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-propagation-aspect.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-propagation-derived-type.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-propagation-override.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-propagation-projection.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-propagation-type.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-targets.cds",
+      "status": "generated"
+    },
+    {
+      "file": "annotations/annotation-values.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/composition-02.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/composition.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedAssociation-02.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedAssociation-03.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedAssociation-04.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedAssociation-05.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedAssociation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedAssociationMultiple.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedCompositionAspect-02.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedCompositionAspect.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedCompositionInline.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/managedCompositionNested.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/manyToManyJunction-02.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/manyToManyJunction-03.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/manyToManyJunction.cds",
+      "status": "generated"
+    },
+    {
+      "file": "associations/mixedRelationships.cds",
+      "status": "generated"
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/annotation-comment-doc-propogation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/comment-doc-non-propagation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/comment-doc-propagation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/commentBlock.cds",
+      "status": "generated"
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/commentDoc.cds",
+      "status": "generated"
+    },
+    {
+      "file": "comments/sap-cdl-comment-fixtures/commentLine.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionArithmetic.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionCase.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionComparison.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionLiterals.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionNullAndString.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionRangeAndLogical.cds",
+      "status": "generated"
+    },
+    {
+      "file": "expressions/expressionTernary.cds",
+      "status": "generated"
+    },
+    {
+      "file": "imports/importAspectIntoEntity.cds",
+      "status": "generated"
+    },
+    {
+      "file": "imports/importCalculatedEntity.cds",
+      "status": "generated"
+    },
+    {
+      "file": "imports/importLiteralAndDocumentedTypes.cds",
+      "status": "generated"
+    },
+    {
+      "file": "imports/importNamespaceAlias.cds",
+      "status": "generated"
+    },
+    {
+      "file": "imports/importNamespacedAspectsAndValidation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "imports/importProjectionParameters.cds",
+      "status": "expected-rejection",
+      "codes": [
+        "unsupported-service-entity"
+      ],
+      "message": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/imports/importProjectionParameters.cds:6:3: unsupported-service-entity: Simple CDL does not support entity exposure in services"
+    },
+    {
+      "file": "literals/literalArray.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalArrayWillError.cds",
+      "status": "expected-rejection",
+      "codes": [
+        "syntax-error"
+      ],
+      "message": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/literals/literalArrayWillError.cds:8:64: syntax-error: Expecting token of type --> Atom <-- but found --> '[' <--"
+    },
+    {
+      "file": "literals/literalDecimal.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalEscapedString.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalExponentInteger.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalExponentSmall.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalFalse.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalInteger.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalNull.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalRecord.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalRecordWillFail.cds",
+      "status": "expected-rejection",
+      "codes": [
+        "syntax-error"
+      ],
+      "message": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/literals/literalRecordWillFail.cds:13:65: syntax-error: Expecting token of type --> Atom <-- but found --> '{' <--"
+    },
+    {
+      "file": "literals/literalString.cds",
+      "status": "generated"
+    },
+    {
+      "file": "literals/literalTrue.cds",
+      "status": "generated"
+    },
+    {
+      "file": "projections/project-everything-excluding.cds",
+      "status": "generated"
+    },
+    {
+      "file": "projections/project-everything-explicit-star.cds",
+      "status": "generated"
+    },
+    {
+      "file": "projections/project-everything-implicit.cds",
+      "status": "generated"
+    },
+    {
+      "file": "projections/project-named-elements.cds",
+      "status": "generated"
+    },
+    {
+      "file": "services/projectionParameters.cds",
+      "status": "generated"
+    },
+    {
+      "file": "services/serviceActions.cds",
+      "status": "generated"
+    },
+    {
+      "file": "services/serviceDefinition.cds",
+      "status": "generated"
+    },
+    {
+      "file": "services/serviceEvents.cds",
+      "status": "generated"
+    },
+    {
+      "file": "services/serviceFunctions.cds",
+      "status": "generated"
+    },
+    {
+      "file": "services/serviceMixed.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/aspectBasic.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/aspectIncludesAspect.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/aspectIncludesType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/aspectUsesArrayType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/aspectUsesNamedType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/aspectUsesStructuredType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/constraintNotNull.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/defaultElement.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/defaultType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityAspectAndNamedTypes.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityAspectArrayEnumDefault.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds",
+      "status": "expected-rejection",
+      "codes": [
+        "enum-undefined"
+      ],
+      "message": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/types-aspects-entities/entityAspectArrayEnumDefaultWillWarn.cds:16:3: enum-undefined: Unknown enum symbol junk"
+    },
+    {
+      "file": "types-aspects-entities/entityBasic.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityDeepMixedModel.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesAspectColon.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesAspectExtend.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesCompositeAspect.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesStructuredType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityIncludesTwoAspects.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityInlineStructuredType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityKey.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityMultipleKeys.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityTwoAspectsAndStructuredType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityUsesArrayType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityUsesEnumType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityUsesNamedType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/entityUsesStructuredType.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/enumDefault.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/enumInteger.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/enumString.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/enumStringExplicit.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/inlineEnum.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/namespace-aspect-mixed.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/namespace-basic.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/structuredTypeNested.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeArrayNamed.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeArrayScalar.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeArrayStructured.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeDerived.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeIncludesAspect.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeIncludesTwoAspects.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeOfSameEntityElement.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeReferenceElement.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeScalar.cds",
+      "status": "generated"
+    },
+    {
+      "file": "types-aspects-entities/typeStructured.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-action-parameters.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-action-structured-parameter.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-aspect-propagation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-aspect-type-combination.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-collection-element-type.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-collection-mandatory.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-enum.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-format-email.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-format-message.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-format.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-function-parameters.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-inline-enum.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-inline-structured.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-integrity-disabled.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-integrity-enabled.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-mandatory-message.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-mandatory.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-mixed.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-named-type-format.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-named-type-range.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-not-null-vs-mandatory.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-not-null.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-projection-propagation.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-projection-subset.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-range-decimal.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-range-integer.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-range-message.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-range-open.cds",
+      "status": "expected-rejection",
+      "codes": [
+        "unsupported-annotation-expression"
+      ],
+      "message": "C:/Users/Owner/Documents/dev/voyzu/voyzu-semantic-contracts/tests/validation/validation-range-open.cds:6:19: unsupported-annotation-expression: Simple CDL does not support annotation expressions"
+    },
+    {
+      "file": "validation/validation-readonly-mandatory-combination.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-readonly.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-structured.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-target-multiple.cds",
+      "status": "generated"
+    },
+    {
+      "file": "validation/validation-target.cds",
+      "status": "generated"
+    }
+  ]
+}

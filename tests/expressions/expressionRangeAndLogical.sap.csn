@@ -1,0 +1,117 @@
+{
+  "definitions": {
+    "Products": {
+      "kind": "entity",
+      "elements": {
+        "price": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        },
+        "quantity": {
+          "type": "cds.Integer"
+        },
+        "active": {
+          "type": "cds.Boolean"
+        },
+        "midPrice": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "price"
+                ]
+              },
+              "between",
+              {
+                "val": 50
+              },
+              "and",
+              {
+                "val": 100
+              }
+            ]
+          }
+        },
+        "available": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "ref": [
+                  "active"
+                ]
+              },
+              "=",
+              {
+                "val": true
+              },
+              "and",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              },
+              ">",
+              {
+                "val": 0
+              }
+            ]
+          }
+        },
+        "featured": {
+          "@Core.Computed": true,
+          "type": "cds.Boolean",
+          "value": {
+            "stored": true,
+            "xpr": [
+              {
+                "xpr": [
+                  {
+                    "ref": [
+                      "price"
+                    ]
+                  },
+                  ">",
+                  {
+                    "val": 100
+                  },
+                  "and",
+                  {
+                    "ref": [
+                      "active"
+                    ]
+                  },
+                  "=",
+                  {
+                    "val": true
+                  }
+                ]
+              },
+              "or",
+              {
+                "ref": [
+                  "quantity"
+                ]
+              },
+              ">",
+              {
+                "val": 50
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.1.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,24 @@
+{
+  "definitions": {
+    "Person": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "email": {
+          "type": "cds.String",
+          "length": 255,
+          "@assert.format": "/^\\S+@\\S+\\.\\S+$/",
+          "@assert.format.message": "Provide a valid email address"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

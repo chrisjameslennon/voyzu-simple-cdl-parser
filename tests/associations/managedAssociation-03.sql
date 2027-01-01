@@ -1,0 +1,18 @@
+CREATE TABLE ProductCategories (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  PRIMARY KEY(ID)
+);
+
+CREATE TABLE Products (
+  ID INTEGER NOT NULL,
+  name VARCHAR(255),
+  category_ID INTEGER,
+  PRIMARY KEY(ID)
+);
+
+ALTER TABLE Products
+ADD CONSTRAINT c__Products_category
+FOREIGN KEY(category_ID)
+REFERENCES ProductCategories(ID)
+DEFERRABLE INITIALLY DEFERRED;

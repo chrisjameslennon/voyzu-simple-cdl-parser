@@ -1,0 +1,72 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare omission from the base table and expansion in the projection.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "amount": {
+          "type": "cds.Integer"
+        },
+        "doubled": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "value": {
+            "xpr": [
+              {
+                "ref": [
+                  "amount"
+                ]
+              },
+              "*",
+              {
+                "val": 2
+              }
+            ]
+          }
+        }
+      }
+    },
+    "P": {
+      "kind": "entity",
+      "projection": {
+        "from": {
+          "ref": [
+            "E"
+          ]
+        },
+        "columns": [
+          {
+            "ref": [
+              "id"
+            ]
+          },
+          {
+            "ref": [
+              "doubled"
+            ]
+          }
+        ]
+      },
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "doubled": {
+          "@Core.Computed": true,
+          "type": "cds.Integer",
+          "$calc": true
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

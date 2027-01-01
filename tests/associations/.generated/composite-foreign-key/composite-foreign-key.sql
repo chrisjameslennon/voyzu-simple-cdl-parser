@@ -1,0 +1,18 @@
+CREATE TABLE "T" (
+  "a" INTEGER NOT NULL,
+  "b" VARCHAR(2) NOT NULL,
+  PRIMARY KEY("a", "b")
+);
+
+CREATE TABLE "E" (
+  "id" INTEGER NOT NULL,
+  "t_a" INTEGER,
+  "t_b" VARCHAR(2),
+  PRIMARY KEY("id")
+);
+
+ALTER TABLE "E"
+ADD CONSTRAINT "c__E_t"
+FOREIGN KEY("t_a", "t_b")
+REFERENCES "T"("a", "b")
+DEFERRABLE INITIALLY DEFERRED;

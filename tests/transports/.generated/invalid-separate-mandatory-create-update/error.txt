@@ -1,0 +1,1 @@
+InvalidDefinitionError: Example.value: Use mandatory.onCreateAndUpdate instead of mandatory.onCreate plus mandatory.onUpdate

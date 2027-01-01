@@ -1,0 +1,37 @@
+{
+  "definitions": {
+    "Percentage": {
+      "kind": "type",
+      "type": "cds.Decimal",
+      "precision": 5,
+      "scale": 2,
+      "@assert.range": [
+        0,
+        100
+      ]
+    },
+    "Product": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "discountPercentage": {
+          "precision": 5,
+          "scale": 2,
+          "@assert.range": [
+            0,
+            100
+          ],
+          "type": "Percentage"
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

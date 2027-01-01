@@ -1,0 +1,5 @@
+CREATE TABLE Product (
+  id INTEGER NOT NULL,
+  price DECIMAL(12, 2),
+  PRIMARY KEY(id)
+);

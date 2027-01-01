@@ -1,0 +1,25 @@
+{
+  "definitions": {
+    "E": {
+      "kind": "entity",
+      "doc": "Compare CSN and SQL rendering of the current_timestamp default.",
+      "elements": {
+        "id": {
+          "key": true,
+          "type": "cds.Integer"
+        },
+        "created": {
+          "type": "cds.Timestamp",
+          "default": {
+            "func": "current_timestamp"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "CDS Compiler v7.2.1",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

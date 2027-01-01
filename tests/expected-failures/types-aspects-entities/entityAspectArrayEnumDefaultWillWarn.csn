@@ -1,0 +1,52 @@
+{
+  "definitions": {
+    "Status": {
+      "kind": "type",
+      "type": "cds.String",
+      "enum": {
+        "active": {},
+        "inactive": {}
+      }
+    },
+    "Tags": {
+      "kind": "type",
+      "items": {
+        "type": "cds.String"
+      }
+    },
+    "Taggable": {
+      "kind": "aspect",
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        }
+      }
+    },
+    "Customer": {
+      "kind": "entity",
+      "includes": [
+        "Taggable"
+      ],
+      "elements": {
+        "tags": {
+          "type": "Tags"
+        },
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "status": {
+          "type": "Status",
+          "default": {
+            "#": "junk"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.1.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

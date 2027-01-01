@@ -1,0 +1,22 @@
+{
+  "definitions": {
+    "Order Details": {
+      "kind": "entity",
+      "elements": {
+        "id": {
+          "type": "cds.Integer",
+          "key": true
+        },
+        "a\"b": {
+          "type": "cds.String"
+        }
+      },
+      "doc": "Compare escaping of spaces and embedded double quotes in delimited identifiers."
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}

@@ -1,0 +1,68 @@
+{
+  "definitions": {
+    "CommercialService": {
+      "kind": "service"
+    },
+    "CommercialService.Summary": {
+      "kind": "type",
+      "elements": {
+        "count": {
+          "type": "cds.Integer"
+        },
+        "total": {
+          "type": "cds.Decimal",
+          "precision": 12,
+          "scale": 2
+        }
+      }
+    },
+    "CommercialService.countOrders": {
+      "kind": "function",
+      "returns": {
+        "type": "cds.Integer"
+      }
+    },
+    "CommercialService.orderTotal": {
+      "kind": "function",
+      "params": {
+        "orderID": {
+          "type": "cds.Integer"
+        }
+      },
+      "returns": {
+        "type": "cds.Decimal",
+        "precision": 12,
+        "scale": 2
+      }
+    },
+    "CommercialService.summary": {
+      "kind": "function",
+      "returns": {
+        "type": "CommercialService.Summary"
+      }
+    },
+    "CommercialService.lookupCustomer": {
+      "kind": "function",
+      "params": {
+        "customerID": {
+          "type": "cds.Integer"
+        }
+      },
+      "returns": {
+        "elements": {
+          "found": {
+            "type": "cds.Boolean"
+          },
+          "name": {
+            "type": "cds.String"
+          }
+        }
+      }
+    }
+  },
+  "meta": {
+    "creator": "Voyzu Simple CDL compiler v0.2.0",
+    "compilerCsnFlavor": "inferred"
+  },
+  "$version": "2.0"
+}
