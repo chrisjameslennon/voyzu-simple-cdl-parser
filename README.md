@@ -53,7 +53,7 @@ Having a single source of truth when it comes to an application's data models is
 
 For these reasons I have created this simple CDL language specification and associated parser, which supports the core elements of CDL and compiles to SQL, TypeScript, TypeBox for runtime typing and a React Flow format that can be used to visualize data models.
 
-[Simple CDL Language specification](docs/spec.md) · [Parser output specifications](docs/parser-specs.md)
+[Simple CDL Language specification](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/spec.md) · [Parser output specifications](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/parser-specs.md)
 
 ## Quick start
 
@@ -184,7 +184,7 @@ compile('./models', {
 });
 ```
 
-Normal SQL preserves identifier casing, adds enum and Map checks, uses parent-specific composition backlinks and supports identity columns. See the [SQL specification](docs/parser-specs.md#sql) for examples of the differences from SAP.
+Normal SQL preserves identifier casing, adds enum and Map checks, uses parent-specific composition backlinks and supports identity columns. See the [SQL specification](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/parser-specs.md#sql) for examples of the differences from SAP.
 
 ## CLI
 
@@ -249,7 +249,7 @@ The TypeScript and TypeBox generators also produce the following contracts where
 | `.create.ts` | `.create.typebox.ts` | Create contract |
 | `.update.ts` | `.update.typebox.ts` | Update contract |
 
-See [transport annotations](docs/parser-specs.md#transport-annotations) to control which fields are included, mandatory or nullable in each contract.
+See [transport annotations](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/parser-specs.md#transport-annotations) to control which fields are included, mandatory or nullable in each contract.
 
 Generating a specific output leaves other existing artifact families unchanged. Folder compilation removes obsolete merged TypeScript and TypeBox files for the selected families.
 
@@ -414,7 +414,7 @@ CDL projections generate views, including chained projections and calculated fie
 entity CustomerSummary as projection on Customer { id, name };
 ```
 
-See [Views & Projections](docs/spec.md#views--projections) and the [SQL specification](docs/parser-specs.md#sql).
+See [Views & Projections](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/spec.md#views--projections) and the [SQL specification](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/parser-specs.md#sql).
 
 ### TypeBox schemas
 
@@ -426,7 +426,7 @@ Developers provide their own [React Flow](https://reactflow.dev/) renderer to vi
 
 The [Voyzu Data Model Visualizer](https://github.com/chrisjameslennon/voyzu-applications/tree/main/applications/data-model-visualizer) is an example of such an implementation, providing an interactive diagram of entities, relationships and their properties.
 
-See the [Flow specification](docs/parser-specs.md#flow-json).
+See the [Flow specification](https://github.com/chrisjameslennon/voyzu-simple-cdl-parser/blob/main/docs/parser-specs.md#flow-json).
 
 
 ## Tests
