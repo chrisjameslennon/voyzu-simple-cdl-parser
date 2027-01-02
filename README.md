@@ -443,7 +443,7 @@ npm test
 ## Further reading
 
 - [SAP Conceptual Data Language](https://cap.cloud.sap/docs/cds/cdl)
-- [Voyzu Data Model Visualizer](https://github.com/chrisjameslennon/voyzu-applications/tree/main/applications/data-model-visualizer)
+- [Voyzu Data Model Visualizer](https://voyzu.org/applications/data-model-visualizer)
 
 ## License
 
