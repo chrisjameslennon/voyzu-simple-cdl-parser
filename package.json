@@ -1,6 +1,6 @@
 {
   "name": "@voyzu/simple-cdl-parser",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "license": "MIT",
   "type": "module",
   "description": "Compile Simple CDL data models to CSN, SQL, TypeScript, TypeBox and Flow JSON.",
